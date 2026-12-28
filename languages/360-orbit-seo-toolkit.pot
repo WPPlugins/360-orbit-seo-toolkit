@@ -1,0 +1,4582 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 360 Orbit SEO Toolkit\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: 360-orbit-seo-toolkit\n"
+
+msgid "The other version of SEO Toolkit was automatically deactivated, since Free and Pro cannot be active at the same time."
+msgstr ""
+
+msgid "Titles, sitemaps, schema, redirects and content analysis without ads in your dashboard."
+msgstr ""
+
+msgid "No changelog available."
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Assistant"
+msgstr ""
+
+msgid "Modules"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Roles"
+msgstr ""
+
+msgid "Export/Import"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "SEO Toolkit Pro"
+msgstr ""
+
+msgid "Titles & meta"
+msgstr ""
+
+msgid "Title, description, canonical, robots, Open Graph and X cards for every page."
+msgstr ""
+
+msgid "Sitemaps"
+msgstr ""
+
+msgid "XML sitemaps, robots.txt and llms.txt."
+msgstr ""
+
+msgid "Schema"
+msgstr ""
+
+msgid "Structured data (JSON-LD) and breadcrumbs."
+msgstr ""
+
+msgid "Redirects"
+msgstr ""
+
+msgid "Redirects, 404 monitor and automatic redirects when a URL changes."
+msgstr ""
+
+msgid "Content analysis"
+msgstr ""
+
+msgid "SEO and readability checks in the editor, for German and English."
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Takes over titles, descriptions, schema and redirects from other SEO plugins."
+msgstr ""
+
+msgid "SEO Toolkit"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Saving …"
+msgstr ""
+
+msgid "Checking …"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "The settings could not be saved. Please reload the page and try again."
+msgstr ""
+
+msgid "Choose logo"
+msgstr ""
+
+msgid "Use as logo"
+msgstr ""
+
+msgid "SEO Toolkit sections"
+msgstr ""
+
+msgid "This feature is part of %s and is not included in the free version."
+msgstr ""
+
+msgid "Upgrade to Pro"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Silent"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Switch modules on or off"
+msgstr ""
+
+msgid "A switched-off module does nothing at all. Its settings are kept and apply again as soon as you switch it back on."
+msgstr ""
+
+msgid "Output despite %s"
+msgstr ""
+
+msgid "For experts only: both plugins then output the same tags, which can confuse search engines."
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Search engines use this to show who is behind the website."
+msgstr ""
+
+msgid "The website represents"
+msgstr ""
+
+msgid "A company or organization"
+msgstr ""
+
+msgid "A person"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Empty: the name of the website is used."
+msgstr ""
+
+msgid "Short name"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "Remove logo"
+msgstr ""
+
+msgid "Person"
+msgstr ""
+
+msgid "— Select —"
+msgstr ""
+
+msgid "Social profiles"
+msgstr ""
+
+msgid "One address per line, beginning with https://."
+msgstr ""
+
+msgid "Separator"
+msgstr ""
+
+msgid "Separator between the parts of a title"
+msgstr ""
+
+msgid "Used for %sep% in titles, for example “About us – Company”."
+msgstr ""
+
+msgid "Deleting the plugin"
+msgstr ""
+
+msgid "Remove all SEO data when the plugin is deleted"
+msgstr ""
+
+msgid "Off: SEO titles, descriptions and redirects stay in the database when you delete the plugin. On: they are deleted for good together with the plugin."
+msgstr ""
+
+msgid "Everything a website needs for search engines is in this free version. Pro saves agencies and larger websites time:"
+msgstr ""
+
+msgid "Bulk editing of titles and descriptions, CSV export and import"
+msgstr ""
+
+msgid "Schema types per post, templates and conditions"
+msgstr ""
+
+msgid "Redirects with regular expressions, CSV import and groups"
+msgstr ""
+
+msgid "Internal link suggestions, orphaned content and a site audit"
+msgstr ""
+
+msgid "News and video sitemaps"
+msgstr ""
+
+msgid "Local SEO with locations and opening hours"
+msgstr ""
+
+msgid "Extended product data for WooCommerce"
+msgstr ""
+
+msgid "Export and import of the settings for several websites"
+msgstr ""
+
+msgid "Learn more"
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid "The page has expired. Please reload it and try again."
+msgstr ""
+
+msgid "Unknown settings section."
+msgstr ""
+
+msgid "SEO Toolkit stays silent on your website while %1$s is active, so nothing is output twice. Settings, analysis and import keep working. %2$s"
+msgstr ""
+
+msgid "Take over the data now"
+msgstr ""
+
+msgid "Please enter a license key."
+msgstr ""
+
+msgid "The license server is currently unreachable: %s"
+msgstr ""
+
+msgid "The license server is currently rate limiting requests. The check runs again automatically in a few minutes; the license itself is unaffected."
+msgstr ""
+
+msgid "The license is not valid."
+msgstr ""
+
+msgid "Pro features are locked."
+msgstr ""
+
+msgid "Please activate a valid license."
+msgstr ""
+
+msgid "Manage license"
+msgstr ""
+
+msgid "License inactive."
+msgstr ""
+
+msgid "License expires in %d day(s)."
+msgstr ""
+
+msgid "License active."
+msgstr ""
+
+msgid "Valid until %s."
+msgstr ""
+
+msgid "License Key"
+msgstr ""
+
+msgid "Re-check License"
+msgstr ""
+
+msgid "Activate License"
+msgstr ""
+
+msgid "Disconnect This Website"
+msgstr ""
+
+msgid "Pro features stop on this website until you enter the key again. The license itself stays valid and can be used on another website."
+msgstr ""
+
+msgid "Disconnect this website from the license? Pro features stop until you enter the key again."
+msgstr ""
+
+msgid "Finds unused media files and outdated image sizes."
+msgstr ""
+
+msgid "Cookieless website statistics."
+msgstr ""
+
+msgid "HTTP security headers with guided setup."
+msgstr ""
+
+msgid "Caching, compression and cleanup via .htaccess."
+msgstr ""
+
+msgid "Protects the login area from brute-force attacks."
+msgstr ""
+
+msgid "A weekly digest email instead of constant update notices."
+msgstr ""
+
+msgid "Anonymizes comment IPs and helps with the privacy policy."
+msgstr ""
+
+msgid "Relieves the database: autoloaded options, expired transients and old revisions."
+msgstr ""
+
+msgid "Short, permanent links whose target you can change at any time."
+msgstr ""
+
+msgid "Maintenance and coming-soon page with the right HTTP status and access exceptions."
+msgstr ""
+
+msgid "Keeps a staging copy from sending mails, calling services or being indexed."
+msgstr ""
+
+msgid "Tested up to WordPress %s"
+msgstr ""
+
+msgid "360 WP Orbit – Overview"
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Also show on the WordPress dashboard:"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Small tools for everyday WordPress work — an overview of all installed plugins of the suite."
+msgstr ""
+
+msgid "Plugins and settings"
+msgstr ""
+
+msgid "Version %s"
+msgstr ""
+
+msgid "Open settings"
+msgstr ""
+
+msgid "Language saved."
+msgstr ""
+
+msgid "Language of the plugins:"
+msgstr ""
+
+msgid "Language of the website"
+msgstr ""
+
+msgid "SEO"
+msgstr ""
+
+msgid "Open SEO Toolkit"
+msgstr ""
+
+msgid "Output is switched off by WP360_ST_DISABLE in wp-config.php."
+msgstr ""
+
+msgid "No meta tags, sitemaps, schema or redirects are output. The settings stay usable."
+msgstr ""
+
+msgid "Staging Guard keeps search engines away from this copy. That is how it should be."
+msgstr ""
+
+msgid "WordPress asks search engines not to index this website."
+msgstr ""
+
+msgid "The option “Discourage search engines from indexing this site” is switched on. Switch it off on the live website."
+msgstr ""
+
+msgid "Reading settings"
+msgstr ""
+
+msgid "Another SEO plugin is active: %s. SEO Toolkit stays silent on the website."
+msgstr ""
+
+msgid "Take over its data, then deactivate it."
+msgstr ""
+
+msgid "The self-test found elements that are output more than once."
+msgstr ""
+
+msgid "Usually the theme or a page builder outputs them as well. Switch that off there."
+msgstr ""
+
+msgid "The self-test has not run yet."
+msgstr ""
+
+msgid "It checks whether the theme or another plugin outputs titles or meta tags as well."
+msgstr ""
+
+msgid "The front page is set to noindex."
+msgstr ""
+
+msgid "Search engines will drop the front page. Check the settings of the front page."
+msgstr ""
+
+msgid "The theme does not let plugins set the page title."
+msgstr ""
+
+msgid "It lacks add_theme_support( \"title-tag\" ), so the SEO title cannot appear in the browser tab or in search results. Ask the theme developer or use a current theme."
+msgstr ""
+
+msgid "The website uses plain permalinks (?p=123)."
+msgstr ""
+
+msgid "Addresses with words are easier to read for people and search engines."
+msgstr ""
+
+msgid "Permalink settings"
+msgstr ""
+
+msgid "The <head> still contains entries that search engines do not need."
+msgstr ""
+
+msgid "Found: %s. The plugin 360 Orbit Speed Optimizer removes them."
+msgstr ""
+
+msgid "The setup assistant has not been completed yet."
+msgstr ""
+
+msgid "Start the assistant"
+msgstr ""
+
+msgid "No problems found."
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Self-test: duplicate output"
+msgstr ""
+
+msgid "Loads the front page and the latest post like a search engine does and counts title, description, canonical, og:title and structured data."
+msgstr ""
+
+msgid "Last run: %s"
+msgstr ""
+
+msgid "Page"
+msgstr ""
+
+msgid "Could not be loaded: %s"
+msgstr ""
+
+msgid "Check now"
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "Manage SEO Toolkit"
+msgstr ""
+
+msgid "Edit SEO fields"
+msgstr ""
+
+msgid "Roles saved."
+msgstr ""
+
+msgid "Choose which roles may manage the SEO Toolkit and which may edit the SEO fields of posts. Administrators can always manage the SEO Toolkit."
+msgstr ""
+
+msgid "Role"
+msgstr ""
+
+msgid "Save roles"
+msgstr ""
+
+msgid "Settings imported."
+msgstr ""
+
+msgid "Please choose a file."
+msgstr ""
+
+msgid "The file is too large."
+msgstr ""
+
+msgid "This is not a valid export file."
+msgstr ""
+
+msgid "This file belongs to a different plugin."
+msgstr ""
+
+msgid "This file has an unsupported format version."
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Downloads all settings as a JSON file. The license, API keys, SEO fields and redirects are not included."
+msgstr ""
+
+msgid "Download settings"
+msgstr ""
+
+msgid "Replaces the settings of this website with the contents of an export file. Every value is checked. The license and API keys of this website are kept."
+msgstr ""
+
+msgid "Import settings"
+msgstr ""
+
+msgid "SEO Toolkit is active."
+msgstr ""
+
+msgid "The setup assistant takes a few minutes and sets the basics correctly: who is behind the website, what search engines should index, which modules you need."
+msgstr ""
+
+msgid "Hide this notice"
+msgstr ""
+
+msgid "Indexing"
+msgstr ""
+
+msgid "Switching"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "Company or organization"
+msgstr ""
+
+msgid "Online shop"
+msgstr ""
+
+msgid "Local business"
+msgstr ""
+
+msgid "Blog or magazine"
+msgstr ""
+
+msgid "Steps of the assistant"
+msgstr ""
+
+msgid "Who is behind the website?"
+msgstr ""
+
+msgid "Search engines show this in the results and in the knowledge panel."
+msgstr ""
+
+msgid "What should search engines show?"
+msgstr ""
+
+msgid "Ticked content may appear in search results. The suggestion leaves out attachment pages, post formats and empty taxonomies."
+msgstr ""
+
+msgid "Content types"
+msgstr ""
+
+msgid "Taxonomies"
+msgstr ""
+
+msgid "Archives"
+msgstr ""
+
+msgid "Author archives"
+msgstr ""
+
+msgid "With only one author, the author archive shows the same posts as the blog and is better left out."
+msgstr ""
+
+msgid "Switching from another SEO plugin"
+msgstr ""
+
+msgid "These SEO plugins are installed. Their titles, descriptions, schema and redirects can be taken over:"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "inactive"
+msgstr ""
+
+msgid "While another SEO plugin is active, SEO Toolkit outputs nothing on the website, so nothing appears twice. Take over the data first, then deactivate the other plugin."
+msgstr ""
+
+msgid "The import itself follows after the assistant, under “Import”. Nothing is taken over before you start it."
+msgstr ""
+
+msgid "No other SEO plugin is installed. Nothing to take over."
+msgstr ""
+
+msgid "Which modules do you need?"
+msgstr ""
+
+msgid "Off until you switch them on"
+msgstr ""
+
+msgid "IndexNow"
+msgstr ""
+
+msgid "Tells Bing, Yandex and other search engines right away when a page changes. Sends the address of the page to these search engines. Switch it on later under “Sitemaps”."
+msgstr ""
+
+msgid "AI suggestions"
+msgstr ""
+
+msgid "Suggests titles, descriptions and alt texts with your own API key. Sends the text of the post to the AI provider you choose, only when you ask for a suggestion."
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Finish and save"
+msgstr ""
+
+msgid "Cancel without saving"
+msgstr ""
+
+msgid "Done: the basics are set."
+msgstr ""
+
+msgid "The self-test could not run. Start it later in the overview."
+msgstr ""
+
+msgid "These elements appear more than once. Usually the theme or a page builder outputs them as well; switch that off there."
+msgstr ""
+
+msgid "Nothing is output twice."
+msgstr ""
+
+msgid "Checklist"
+msgstr ""
+
+msgid "“Discourage search engines from indexing this site” is off. Good."
+msgstr ""
+
+msgid "“Discourage search engines from indexing this site” is on."
+msgstr ""
+
+msgid "Switch it off on the live website"
+msgstr ""
+
+msgid "Submit the sitemap in the Google Search Console:"
+msgstr ""
+
+msgid "Open Search Console"
+msgstr ""
+
+msgid "To the overview"
+msgstr ""
+
+msgid "Run the assistant again"
+msgstr ""
+
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+msgid "“Discourage search engines” is on (Settings → Reading)"
+msgstr ""
+
+msgid "Staging Guard protects this website"
+msgstr ""
+
+msgid "Not published"
+msgstr ""
+
+msgid "Password protected"
+msgstr ""
+
+msgid "Search results are always noindex"
+msgstr ""
+
+msgid "Page not found (404)"
+msgstr ""
+
+msgid "Set on this content (“Keep out of search results”)"
+msgstr ""
+
+msgid "Rule for this content type or archive (“Titles & Meta”)"
+msgstr ""
+
+msgid "Term without posts"
+msgstr ""
+
+msgid "SEO: looks good"
+msgstr ""
+
+msgid "SEO: needs attention"
+msgstr ""
+
+msgid "SEO: not indexable"
+msgstr ""
+
+msgid "Title: %1$s (%2$d characters)"
+msgstr ""
+
+msgid "Title: set by the theme"
+msgstr ""
+
+msgid "Description: present"
+msgstr ""
+
+msgid "Description: missing"
+msgstr ""
+
+msgid "Indexable: yes"
+msgstr ""
+
+msgid "Indexable: no – %s"
+msgstr ""
+
+msgid "Canonical: %s"
+msgstr ""
+
+msgid "Canonical: none (noindex)"
+msgstr ""
+
+msgid "Edit SEO"
+msgstr ""
+
+msgid "Rich Results Test"
+msgstr ""
+
+msgid "View in Google (site:)"
+msgstr ""
+
+msgid "%1$d of about %2$d px"
+msgstr ""
+
+msgid "Probably cut off in search results."
+msgstr ""
+
+msgid "No description: search engines pick a passage from the text."
+msgstr ""
+
+msgid "The preview could not be loaded."
+msgstr ""
+
+msgid "SEO title"
+msgstr ""
+
+msgid "Meta description"
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Use image"
+msgstr ""
+
+msgid "No image"
+msgstr ""
+
+msgid "Social"
+msgstr ""
+
+msgid "Advanced"
+msgstr ""
+
+msgid "Empty uses the template from “Titles & Meta”. Shown in grey."
+msgstr ""
+
+msgid "Title for social networks"
+msgstr ""
+
+msgid "Description for social networks"
+msgstr ""
+
+msgid "Empty uses the SEO title and the meta description."
+msgstr ""
+
+msgid "Image for social networks"
+msgstr ""
+
+msgid "Without an image: featured image, then the first image in the content, then the default image. Recommended 1200 × 630 px."
+msgstr ""
+
+msgid "Facebook and LinkedIn"
+msgstr ""
+
+msgid "Own values for X"
+msgstr ""
+
+msgid "Otherwise X uses the values for social networks."
+msgstr ""
+
+msgid "Title for X"
+msgstr ""
+
+msgid "Description for X"
+msgstr ""
+
+msgid "Image for X"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "Canonical URL"
+msgstr ""
+
+msgid "Empty points to this page itself. Only set it if the content is mainly found at another address."
+msgstr ""
+
+msgid "Exclude from the sitemap"
+msgstr ""
+
+msgid "The page stays indexable, e.g. for thank-you pages."
+msgstr ""
+
+msgid "Search engines"
+msgstr ""
+
+msgid "Keep out of search results (noindex)"
+msgstr ""
+
+msgid "Do not follow links (nofollow)"
+msgstr ""
+
+msgid "No cached copy (noarchive)"
+msgstr ""
+
+msgid "No text snippet (nosnippet)"
+msgstr ""
+
+msgid "Do not index images (noimageindex)"
+msgstr ""
+
+msgid "“Discourage search engines” and Staging Guard keep every page out of search results, whatever is set here."
+msgstr ""
+
+msgid "Maximum snippet length (characters, -1 = no limit)"
+msgstr ""
+
+msgid "Image preview size"
+msgstr ""
+
+msgid "Default (large)"
+msgstr ""
+
+msgid "Large"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Maximum video preview (seconds, -1 = no limit)"
+msgstr ""
+
+msgid "Insert variable"
+msgstr ""
+
+msgid "— Choose —"
+msgstr ""
+
+msgid "Click a field first, then choose a variable."
+msgstr ""
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Search result preview"
+msgstr ""
+
+msgid "Desktop"
+msgstr ""
+
+msgid "Mobile"
+msgstr ""
+
+msgid "Guide value: Google measures in pixels and changes the limits without notice."
+msgstr ""
+
+msgid "The post does not exist."
+msgstr ""
+
+msgid "SEO (360 Orbit)"
+msgstr ""
+
+msgid "Replace image"
+msgstr ""
+
+msgid "Search for “%s”"
+msgstr ""
+
+msgid "Page not found"
+msgstr ""
+
+msgid "SEO values of this object as rendered by 360 Orbit SEO Toolkit (title, description, canonical, robots, Open Graph, X) and the ready-made HTML for the head."
+msgstr ""
+
+msgid "Templates apply to every page without its own SEO title or description. What you enter for a single post wins."
+msgstr ""
+
+msgid "Change in “General”"
+msgstr ""
+
+msgid "Default image for social networks"
+msgstr ""
+
+msgid "Used when a page has neither its own social image, a featured image nor an image in the content. Ideal size: 1200 × 630 pixels."
+msgstr ""
+
+msgid "X username of the website"
+msgstr ""
+
+msgid "Shown as twitter:site when a page is shared on X."
+msgstr ""
+
+msgid "Front page"
+msgstr ""
+
+msgid "SEO fields in the editor"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Archive"
+msgstr ""
+
+msgid "Categories, tags and other terms without posts: noindex"
+msgstr ""
+
+msgid "Date archives"
+msgstr ""
+
+msgid "noindex (recommended, date archives repeat the posts)"
+msgstr ""
+
+msgid "Search results"
+msgstr ""
+
+msgid "Search results are always noindex."
+msgstr ""
+
+msgid "Pagination"
+msgstr ""
+
+msgid "Page 2 and later of an archive stay indexable and point their canonical to themselves, as Google recommends. Use %page% in the title to tell the pages apart (“Page 2 of 5”)."
+msgstr ""
+
+msgid "Attachment pages"
+msgstr ""
+
+msgid "Cleanup"
+msgstr ""
+
+msgid "Remove ?replytocom from comment reply links (avoids duplicate addresses)"
+msgstr ""
+
+msgid "Feeds: send noindex in the header (X-Robots-Tag)"
+msgstr ""
+
+msgid "Switch off comment feeds"
+msgstr ""
+
+msgid "Verification"
+msgstr ""
+
+msgid "Paste the code or the whole meta tag. It is only shown on the front page."
+msgstr ""
+
+msgid "Insert variable:"
+msgstr ""
+
+msgid "Click a field first, then a variable. Custom fields: %cf_name%. Empty variables are left out."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Show in search results (index)"
+msgstr ""
+
+msgid "Hide from search results (noindex)"
+msgstr ""
+
+msgid "Use this image"
+msgstr ""
+
+msgid "The front page is the page “%s”. Its own SEO fields apply; empty fields use the template below."
+msgstr ""
+
+msgid "Edit the front page"
+msgstr ""
+
+msgid "Social image"
+msgstr ""
+
+msgid "WordPress shows no separate pages for media files on this website and links straight to the file. Nothing to do."
+msgstr ""
+
+msgid "WordPress shows a separate page for every media file. Such pages rarely help in search results."
+msgstr ""
+
+msgid "Redirect attachment pages to the file"
+msgstr ""
+
+msgid "Without an image the default image from “Titles & Meta” is used."
+msgstr ""
+
+msgid "Title of the author archive"
+msgstr ""
+
+msgid "Description of the author archive"
+msgstr ""
+
+msgid "Keep the author archive out of search results (noindex)"
+msgstr ""
+
+msgid "X username"
+msgstr ""
+
+msgid "Shown as twitter:creator when a post by this person is shared on X."
+msgstr ""
+
+msgid "XML sitemap"
+msgstr ""
+
+msgid "Number of sitemaps:"
+msgstr ""
+
+msgid "Number of addresses:"
+msgstr ""
+
+msgid "Sitemap"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Images"
+msgstr ""
+
+msgid "Last modified"
+msgstr ""
+
+msgid "This sitemap is meant for search engines. It lists only pages that may appear in search results."
+msgstr ""
+
+msgid "This sitemap does not exist."
+msgstr ""
+
+msgid "A real file %s lies in the root directory. The web server delivers it instead of the virtual one."
+msgstr ""
+
+msgid "SEO Toolkit does not change it. Add the line “Sitemap: %s” to it by hand."
+msgstr ""
+
+msgid "SEO Toolkit does not change it. Delete or rename it if SEO Toolkit should create the file."
+msgstr ""
+
+msgid "Sitemap (SEO Toolkit)"
+msgstr ""
+
+msgid "Lists pages, posts by category and other content types for visitors."
+msgstr ""
+
+msgid "Contents"
+msgstr ""
+
+msgid "(no title)"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Latest posts"
+msgstr ""
+
+msgid "Line %1$d is not a known instruction and is left out: %2$s"
+msgstr ""
+
+msgid "Line %1$d has no “User-agent” line above it: %2$s"
+msgstr ""
+
+msgid "Line %1$d blocks the whole website for all search engines: %2$s"
+msgstr ""
+
+msgid "Line %1$d needs a number of seconds: %2$s"
+msgstr ""
+
+msgid "llms.txt is switched off."
+msgstr ""
+
+msgid "There is a real file %s in the root directory of the website. The web server delivers it instead of the virtual one, so the settings here have no effect."
+msgstr ""
+
+msgid "Authors"
+msgstr ""
+
+msgid "SEO Toolkit outputs nothing on the website at the moment (another SEO plugin or WP360_ST_DISABLE). Sitemaps, robots.txt and llms.txt stay as they are without it."
+msgstr ""
+
+msgid "Search engines are kept away from this website (WordPress setting or Staging Guard). The sitemap index stays empty and llms.txt is not delivered."
+msgstr ""
+
+msgid "Address for Google Search Console and Bing Webmaster Tools:"
+msgstr ""
+
+msgid "It contains only pages that may appear in search results: no noindex, no drafts, no password, no canonical pointing elsewhere and nothing excluded with “Exclude from sitemap”."
+msgstr ""
+
+msgid "Entries"
+msgstr ""
+
+msgid "(noindex in “Titles & meta”, not in the sitemap)"
+msgstr ""
+
+msgid "More"
+msgstr ""
+
+msgid "Authors (only with an indexable author archive)"
+msgstr ""
+
+msgid "Images (featured image and images in the content)"
+msgstr ""
+
+msgid "Entries per sitemap"
+msgstr ""
+
+msgid "Between 100 and 10,000. More entries are spread over further sitemaps (post-sitemap2.xml and so on)."
+msgstr ""
+
+msgid "Add the line “Sitemap: %s” to it by hand."
+msgstr ""
+
+msgid "SEO Toolkit adds the sitemap and your own lines to the robots.txt of WordPress. The lines of WordPress and the block of Staging Guard stay. The file is never written to disk."
+msgstr ""
+
+msgid "Own lines"
+msgstr ""
+
+msgid "Allowed: User-agent, Allow, Disallow, Crawl-delay, Sitemap and comments with #. Other lines are left out."
+msgstr ""
+
+msgid "Block AI crawlers"
+msgstr ""
+
+msgid "A block in robots.txt is a request, not an enforcement: well-behaved crawlers follow it. Google-Extended only concerns Gemini and AI training, not the normal Google search."
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Open robots.txt"
+msgstr ""
+
+msgid "Delete or rename it if SEO Toolkit should create the file."
+msgstr ""
+
+msgid "A short overview of the website in Markdown for AI assistants, following the proposal at llmstxt.org: front page, top-level pages and the latest posts, each with its description. Only indexable pages."
+msgstr ""
+
+msgid "llms.txt"
+msgstr ""
+
+msgid "Deliver llms.txt"
+msgstr ""
+
+msgid "Introduction"
+msgstr ""
+
+msgid "Optional. Appears after the description of the website, for example what you offer and for whom."
+msgstr ""
+
+msgid "More content types"
+msgstr ""
+
+msgid "The latest 20 entries of each type you select."
+msgstr ""
+
+msgid "Open llms.txt"
+msgstr ""
+
+msgid "Sitemap for visitors"
+msgstr ""
+
+msgid "Add the block “Sitemap (SEO Toolkit)” to a page, or the shortcode below. It lists the pages in their hierarchy, posts by category and other content types, at most 500 entries."
+msgstr ""
+
+msgid "A key is created when you switch IndexNow on."
+msgstr ""
+
+msgid "Open key file"
+msgstr ""
+
+msgid "Reports new and changed addresses to Bing, Yandex, Seznam, Naver and other search engines via api.indexnow.org. Only the addresses are sent, no content. Google does not take part."
+msgstr ""
+
+msgid "Report changes via IndexNow"
+msgstr ""
+
+msgid "Never on staging copies, while search engines are kept away, outside the production environment or for noindex pages. The same address is reported at most once every 10 minutes."
+msgstr ""
+
+msgid "Key"
+msgstr ""
+
+msgid "Create new key and save"
+msgstr ""
+
+msgid "Last submissions"
+msgstr ""
+
+msgid "Nothing has been sent yet."
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Addresses"
+msgstr ""
+
+msgid "Response"
+msgstr ""
+
+msgid "Breadcrumbs (SEO Toolkit)"
+msgstr ""
+
+msgid "Shows the path to the current page, for example Home › Category › Post."
+msgstr ""
+
+msgid "FAQ (SEO Toolkit)"
+msgstr ""
+
+msgid "Questions and answers that open on click, with FAQPage schema."
+msgstr ""
+
+msgid "Question"
+msgstr ""
+
+msgid "Answer"
+msgstr ""
+
+msgid "Add question"
+msgstr ""
+
+msgid "Remove question"
+msgstr ""
+
+msgid "Post not found."
+msgstr ""
+
+msgid "Page type"
+msgstr ""
+
+msgid "Article type"
+msgstr ""
+
+msgid "Default (%s)"
+msgstr ""
+
+msgid "FAQPage needs at least one question in the block “FAQ (SEO Toolkit)”; without questions the page stays WebPage."
+msgstr ""
+
+msgid "Show structured data"
+msgstr ""
+
+msgid "Shows the saved state. Save first to see your changes."
+msgstr ""
+
+msgid "SEO Toolkit outputs nothing on the website at the moment (another SEO plugin or WP360_ST_DISABLE)."
+msgstr ""
+
+msgid "Schema.org validator"
+msgstr ""
+
+msgid "Main category"
+msgstr ""
+
+msgid "Main %s"
+msgstr ""
+
+msgid "Used in breadcrumbs, structured data and the variable %category%. The address of the post stays the same."
+msgstr ""
+
+msgid "First assigned"
+msgstr ""
+
+msgid "SEO Toolkit outputs nothing on the website at the moment (another SEO plugin or WP360_ST_DISABLE). No structured data and no breadcrumbs are output."
+msgstr ""
+
+msgid "Every page gets one connected block of structured data (JSON-LD) with your organization or person, the website, the page and, for posts, the article. Website name, logo and profiles come from “General”."
+msgstr ""
+
+msgid "Types"
+msgstr ""
+
+msgid "Article type for %s"
+msgstr ""
+
+msgid "For single pages without their own choice. Each page can choose its own type in the sidebar “SEO” (Advanced, Schema). Archives, author pages and the search have fixed types."
+msgstr ""
+
+msgid "Breadcrumbs"
+msgstr ""
+
+msgid "The path to the current page, for example Home › Category › Post. The structured data (BreadcrumbList) is always output; visible breadcrumbs appear where you add the block “Breadcrumbs (SEO Toolkit)”, the shortcode or the PHP function."
+msgstr ""
+
+msgid "Label of the front page"
+msgstr ""
+
+msgid "Prefix"
+msgstr ""
+
+msgid "You are here:"
+msgstr ""
+
+msgid "Current page as last entry"
+msgstr ""
+
+msgid "Posts page in the path of posts (with a static front page)"
+msgstr ""
+
+msgid "Taxonomy in the path of %s"
+msgstr ""
+
+msgid "Themes for Yoast"
+msgstr ""
+
+msgid "Provide yoast_breadcrumb() for themes that call it"
+msgstr ""
+
+msgid "Many themes show breadcrumbs through this function of Yoast SEO. Without Yoast, SEO Toolkit provides it, so these themes show the breadcrumbs without any change. Never while Yoast SEO is active."
+msgstr ""
+
+msgid "Profiles for search engines"
+msgstr ""
+
+msgid "Links to the profiles of this person. Search engines use them to connect the author with these profiles (sameAs). The website comes from the field “Website” above."
+msgstr ""
+
+msgid "%d redirect changed."
+msgid_plural "%d redirects changed."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Old address"
+msgstr ""
+
+msgid "Target"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Hits"
+msgstr ""
+
+msgid "Last used"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Activate"
+msgstr ""
+
+msgid "Deactivate"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "By hand"
+msgstr ""
+
+msgid "Address change"
+msgstr ""
+
+msgid "404 monitor"
+msgstr ""
+
+msgid "Deleted content"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "All types"
+msgstr ""
+
+msgid "All origins"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "No redirects yet."
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "Enter the old address as a path (for example /old-page) or as an address of this website."
+msgstr ""
+
+msgid "This address cannot be redirected: it belongs to the dashboard, the login, the REST API, the sitemaps or the shortlinks."
+msgstr ""
+
+msgid "Choose a valid status code."
+msgstr ""
+
+msgid "Enter a target: a path of this website or an address beginning with http:// or https://."
+msgstr ""
+
+msgid "The target is the same as the source. That would be an endless loop."
+msgstr ""
+
+msgid "There is already a redirect in the opposite direction. Together they would form an endless loop."
+msgstr ""
+
+msgid "The target is redirected again. Visitors and search engines then take a detour (chain); better point directly to the final target."
+msgstr ""
+
+msgid "Another redirect points to this source. It now leads through two redirects (chain); better point it directly to the new target."
+msgstr ""
+
+msgid "A page exists at this address. The redirect takes precedence, so the page can no longer be reached there."
+msgstr ""
+
+msgid "Browsers remember 301 and 308 redirects. To try something out, use 302 first."
+msgstr ""
+
+msgid "Redirect saved."
+msgstr ""
+
+msgid "The redirect could not be saved."
+msgstr ""
+
+msgid "Target missing (answered as 410)"
+msgstr ""
+
+msgid "%1$s (%2$s)"
+msgstr ""
+
+msgid "301 Moved permanently"
+msgstr ""
+
+msgid "302 Found (temporary)"
+msgstr ""
+
+msgid "307 Temporary redirect"
+msgstr ""
+
+msgid "308 Permanent redirect"
+msgstr ""
+
+msgid "410 Deleted"
+msgstr ""
+
+msgid "451 Unavailable for legal reasons"
+msgstr ""
+
+msgid "Redirects are not carried out at the moment (another SEO plugin, WP360_ST_DISABLE or WP360_ST_DISABLE_REDIRECTS). You can still manage them here."
+msgstr ""
+
+msgid "Edit redirect"
+msgstr ""
+
+msgid "New redirect"
+msgstr ""
+
+msgid "Path of this website, optionally with ?parameter=value. Upper and lower case and a slash at the end do not matter."
+msgstr ""
+
+msgid "410 and 451 need no target: the page reports that it was deleted."
+msgstr ""
+
+msgid "Path of this website or a full address. If the path belongs to a post or page, the redirect follows it when its address changes later."
+msgstr ""
+
+msgid "Options"
+msgstr ""
+
+msgid "Pass on the query (?x=1) to the target"
+msgstr ""
+
+msgid "Respect upper and lower case"
+msgstr ""
+
+msgid "Save redirect"
+msgstr ""
+
+msgid "Add redirect"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Search redirects"
+msgstr ""
+
+msgid "Address to test"
+msgstr ""
+
+msgid "This address is never redirected."
+msgstr ""
+
+msgid "Rule #%1$d takes effect: %2$d to %3$s"
+msgstr ""
+
+msgid "No redirect takes effect for this address."
+msgstr ""
+
+msgid "Create a 301 automatically when the address of published content changes (also for up to 50 sub pages)"
+msgstr ""
+
+msgid "Count hits of each redirect"
+msgstr ""
+
+msgid "The address of the deleted content is now empty."
+msgstr ""
+
+msgid "Search engines and links still point to it. What should happen there?"
+msgstr ""
+
+msgid "Create a redirect"
+msgstr ""
+
+msgid "Report as deleted (410)"
+msgstr ""
+
+msgid "Do nothing"
+msgstr ""
+
+msgid "Redirect not found."
+msgstr ""
+
+msgid "Redirect from %s created."
+msgstr ""
+
+msgid "Redirect from %1$s and %2$d sub pages created."
+msgstr ""
+
+msgid "More than 50 sub pages: create the remaining redirects by hand."
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Redirect removed."
+msgstr ""
+
+msgid "%s hit"
+msgid_plural "%s hits"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s active redirect"
+msgid_plural "%s active redirects"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Most frequent 404 errors (last 7 days)"
+msgstr ""
+
+msgid "No page not found errors from visitors in the last 7 days."
+msgstr ""
+
+msgid "Redirect"
+msgstr ""
+
+msgid "All 404 errors"
+msgstr ""
+
+msgid "The 404 monitor records nothing at the moment (another SEO plugin, WP360_ST_DISABLE or WP360_ST_DISABLE_REDIRECTS)."
+msgstr ""
+
+msgid "Addresses on this website that led nowhere. Only the path is stored (without ?query), the host of the referring page and whether it was a bot; never IP addresses or the full browser identification. At most %d entries; older entries with few hits make room."
+msgstr ""
+
+msgid "Search addresses"
+msgstr ""
+
+msgid "Delete all entries"
+msgstr ""
+
+msgid "Record page not found errors"
+msgstr ""
+
+msgid "Hide attack attempts (requests for /.env, /.git/, backup files, phpMyAdmin and the like)"
+msgstr ""
+
+msgid "Last seen"
+msgstr ""
+
+msgid "Referred by"
+msgstr ""
+
+msgid "Bot"
+msgstr ""
+
+msgid "Ignore"
+msgstr ""
+
+msgid "Show again"
+msgstr ""
+
+msgid "Visitors"
+msgstr ""
+
+msgid "Bots"
+msgstr ""
+
+msgid "Ignored"
+msgstr ""
+
+msgid "No page not found errors recorded."
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "%d image has no alternative text."
+msgid_plural "%d images have no alternative text."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d link to other pages of this website."
+msgid_plural "%d links to other pages of this website."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "The keyword is at the beginning of the SEO title. Search results show the title first, so this helps people recognise the topic."
+msgstr ""
+
+msgid "The keyword is in the SEO title, but not at the beginning. Words at the beginning catch the eye first in search results."
+msgstr ""
+
+msgid "The keyword is missing from the SEO title. The title is the strongest signal of what the page is about."
+msgstr ""
+
+msgid "The keyword is in the description. Search engines often highlight it in the result."
+msgstr ""
+
+msgid "The keyword is missing from the description. Searchers see the description below the title and decide whether to click."
+msgstr ""
+
+msgid "The keyword is in the address of the page."
+msgstr ""
+
+msgid "The keyword is not in the address. A short address with the keyword tells people and search engines what to expect. Change it only for new pages; SEO Toolkit creates a redirect for older ones."
+msgstr ""
+
+msgid "The keyword appears at the beginning of the text, so readers see right away that they are in the right place."
+msgstr ""
+
+msgid "The keyword does not appear in the first paragraph. Name the topic early, so readers know they are in the right place."
+msgstr ""
+
+msgid "The keyword appears in a subheading."
+msgstr ""
+
+msgid "No subheading (H2/H3) contains the keyword. Subheadings structure the text for readers and search engines."
+msgstr ""
+
+msgid "Keyword density %1$s %% (found: %2$d). That is within the guide value of 0.5 to 3 %%."
+msgstr ""
+
+msgid "Keyword density %1$s %% (found: %2$d). Guide value: 0.5 to 3 %%. Write naturally; this is only a rough guide."
+msgstr ""
+
+msgid "At least one image has the keyword in its alternative text."
+msgstr ""
+
+msgid "No image has the keyword in its alternative text. Alternative texts describe images for blind people and for image search."
+msgstr ""
+
+msgid "The text has %1$d words (minimum %2$d)."
+msgstr ""
+
+msgid "The text has %1$d words; %2$d are recommended for this content type. Longer texts can answer a question more completely."
+msgstr ""
+
+msgid "No link to other pages of this website. Internal links help readers move on and search engines find related pages."
+msgstr ""
+
+msgid "The text links to other websites."
+msgstr ""
+
+msgid "The text does not link to other websites. That is fine; sources can make a text more credible."
+msgstr ""
+
+msgid "The text has no image. Images make texts easier to take in and can be found in image search."
+msgstr ""
+
+msgid "All images have an alternative text."
+msgstr ""
+
+msgid "The SEO title fits into the search result."
+msgstr ""
+
+msgid "The SEO title is too short or will be cut off in the search result (see the preview)."
+msgstr ""
+
+msgid "The description fits into the search result."
+msgstr ""
+
+msgid "The description is too short or will be cut off in the search result (see the preview)."
+msgstr ""
+
+msgid "Another post already uses this main keyword. Two pages on the same topic compete with each other; consider merging them or choosing a different focus."
+msgstr ""
+
+msgid "No keyword yet. Enter the term people search for to find this page."
+msgstr ""
+
+msgid "This page is set to noindex, so the analysis has no effect in search engines."
+msgstr ""
+
+msgid "%d paragraph has more than 150 words. Short paragraphs make it easier to scan the text."
+msgid_plural "%d paragraphs have more than 150 words. Short paragraphs make it easier to scan the text."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Flesch Reading Ease %s: easy to read (from 60)."
+msgstr ""
+
+msgid "Flesch Reading Ease %s: hard to read (60 or more is good). Shorter sentences and simpler words help."
+msgstr ""
+
+msgid "Vienna readability formula: school grade %1$s (target up to %2$s). The formula was developed for German non-fiction."
+msgstr ""
+
+msgid "Vienna readability formula: school grade %1$s (target up to %2$s). Long words raise the grade; compound nouns in technical texts are often fine. On its own, this never turns the light red."
+msgstr ""
+
+msgid "Flesch score for German (Amstad): %s. From 50 the text counts as fairly easy; shown for comparison only."
+msgstr ""
+
+msgid "%s %% of the sentences have more than 20 words (up to 25 %% is good)."
+msgstr ""
+
+msgid "%s %% of the sentences have more than 20 words; aim for at most 25 %%. Long sentences are harder to follow, especially on phones."
+msgstr ""
+
+msgid "No paragraph is longer than 150 words."
+msgstr ""
+
+msgid "%1$s %% of the sentences are passive (up to %2$s %% is good)."
+msgstr ""
+
+msgid "%1$s %% of the sentences are passive (aim for at most %2$s %%). Active sentences say who does what and are easier to read."
+msgstr ""
+
+msgid "The sentences start with varied words."
+msgstr ""
+
+msgid "%1$d sentences in a row start with “%2$s”. Varied beginnings make the text livelier."
+msgstr ""
+
+msgid "Subheadings divide the text into readable sections (longest section: %d words)."
+msgstr ""
+
+msgid "A section has %d words without a subheading. Subheadings at least every 300 words help readers find their way."
+msgstr ""
+
+msgid "%s %% of the sentences contain transition words (from 20 %% is good)."
+msgstr ""
+
+msgid "%s %% of the sentences contain transition words such as “therefore” or “for example”; aim for 20 %%. They connect the ideas of the text."
+msgstr ""
+
+msgid "Readability"
+msgstr ""
+
+msgid "Good"
+msgstr ""
+
+msgid "Can be improved"
+msgstr ""
+
+msgid "Needs action"
+msgstr ""
+
+msgid "Not analysed"
+msgstr ""
+
+msgid "Not available"
+msgstr ""
+
+msgid "Index"
+msgstr ""
+
+msgid "noindex (content type)"
+msgstr ""
+
+msgid "noindex"
+msgstr ""
+
+msgid "All analysis results"
+msgstr ""
+
+msgid "Filter by analysis"
+msgstr ""
+
+msgid "The analysis is switched off for this content type."
+msgstr ""
+
+msgid "Analysis"
+msgstr ""
+
+msgid "%s of 100"
+msgstr ""
+
+msgid "Problem"
+msgstr ""
+
+msgid "Main keyword"
+msgstr ""
+
+msgid "The term people search for to find this page."
+msgstr ""
+
+msgid "Keyword %d"
+msgstr ""
+
+msgid "Synonyms"
+msgstr ""
+
+msgid "Separated by commas; they count like the keyword."
+msgstr ""
+
+msgid "Add keyword"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Keyword “%s”"
+msgstr ""
+
+msgid "Main keyword already used in:"
+msgstr ""
+
+msgid "Only the first 50,000 words were analysed."
+msgstr ""
+
+msgid "Readability is not available for the language of this post (German and English only)."
+msgstr ""
+
+msgid "No text to analyse yet."
+msgstr ""
+
+msgid "All checks are guide values. The lights show whether something needs attention; 100 points are not the goal."
+msgstr ""
+
+msgid "Analysing …"
+msgstr ""
+
+msgid "Updating …"
+msgstr ""
+
+msgid "The analysis could not be loaded."
+msgstr ""
+
+msgid "Posts and pages"
+msgstr ""
+
+msgid "Categories and tags"
+msgstr ""
+
+msgid "Would be taken over"
+msgstr ""
+
+msgid "Taken over"
+msgstr ""
+
+msgid "Skipped (already set)"
+msgstr ""
+
+msgid "Variables removed"
+msgstr ""
+
+msgid "Errors"
+msgstr ""
+
+msgid "Notes"
+msgstr ""
+
+msgid "SEO Toolkit already has a value here. Tick “Overwrite existing values” to replace it."
+msgstr ""
+
+msgid "The other plugin forced this page to be indexed. SEO Toolkit has no such setting; the page follows the rule of its content type."
+msgstr ""
+
+msgid "The image is not in the media library, so it was not taken over. Choose it again in the editor."
+msgstr ""
+
+msgid "The same redirect already exists."
+msgstr ""
+
+msgid "The old address is empty or not an address of this website."
+msgstr ""
+
+msgid "The target is not a valid address."
+msgstr ""
+
+msgid "The status code is not supported."
+msgstr ""
+
+msgid "This kind of comparison is not supported."
+msgstr ""
+
+msgid "This address cannot be redirected (dashboard, login, REST API, sitemaps)."
+msgstr ""
+
+msgid "The target is the same as the source (endless loop)."
+msgstr ""
+
+msgid "There is already a redirect in the opposite direction (endless loop)."
+msgstr ""
+
+msgid "Could not be saved."
+msgstr ""
+
+msgid "Schema type %s is not available in SEO Toolkit."
+msgstr ""
+
+msgid "Separator %s is not available in SEO Toolkit. Choose one under “General”."
+msgstr ""
+
+msgid "Module “%s” is switched off."
+msgstr ""
+
+msgid "The content analysis is switched off for %s."
+msgstr ""
+
+msgid "Taxonomy %s does not belong to this content type."
+msgstr ""
+
+msgid "Unknown import run."
+msgstr ""
+
+msgid "Area"
+msgstr ""
+
+msgid "Object"
+msgstr ""
+
+msgid "Field"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Working …"
+msgstr ""
+
+msgid "Dry run finished. Nothing has been changed yet."
+msgstr ""
+
+msgid "Import finished."
+msgstr ""
+
+msgid "The last import has been undone."
+msgstr ""
+
+msgid "The step failed. Please reload the page; an interrupted import can be continued."
+msgstr ""
+
+msgid "Undo the last import? All values it took over are reset, and the redirects it created are removed."
+msgstr ""
+
+msgid "Unknown step."
+msgstr ""
+
+msgid "Result of the dry run"
+msgstr ""
+
+msgid "Result of the import"
+msgstr ""
+
+msgid "Numbers count fields (title, description, robots …), not posts."
+msgstr ""
+
+msgid "Download report (CSV)"
+msgstr ""
+
+msgid "Next steps"
+msgstr ""
+
+msgid "Deactivate %s. SEO Toolkit does not do this for you. While it is active, SEO Toolkit outputs nothing on the website."
+msgstr ""
+
+msgid "Then run the self-test on the overview page."
+msgstr ""
+
+msgid "Open the overview"
+msgstr ""
+
+msgid "Switch from another SEO plugin"
+msgstr ""
+
+msgid "Takes over titles, descriptions, canonicals, robots, social data, focus keywords, primary categories, redirects and the basic settings. The data of the other plugin is only read, never changed or deleted."
+msgstr ""
+
+msgid "A dry run for %s was interrupted."
+msgstr ""
+
+msgid "An import from %s was interrupted."
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Data is found even when the plugin is deactivated or deleted. One source per run."
+msgstr ""
+
+msgid "Plugin"
+msgstr ""
+
+msgid "yes"
+msgstr ""
+
+msgid "What should be taken over?"
+msgstr ""
+
+msgid "Overwrite existing values"
+msgstr ""
+
+msgid "Without this, fields that already have a value in SEO Toolkit stay as they are and are listed as skipped."
+msgstr ""
+
+msgid "Redirects with patterns or regular expressions are taken over and stay active; invalid expressions and rules beyond 200 active pattern rules are taken over switched off."
+msgstr ""
+
+msgid "Start dry run"
+msgstr ""
+
+msgid "Import now"
+msgstr ""
+
+msgid "The dry run calculates everything and changes nothing. “Import now” becomes available after a dry run with the same choices."
+msgstr ""
+
+msgid "Last import from %1$s on %2$s. It can be undone for 30 days."
+msgstr ""
+
+msgid "Undo last import"
+msgstr ""
+
+msgid "Resets every value the import took over and removes the redirects it created, unless you have edited them since. The data of the other plugin stays untouched."
+msgstr ""
+
+msgid "settings"
+msgstr ""
+
+msgid "Imported from %1$s on %2$s"
+msgstr ""
+
+msgid "Unknown source."
+msgstr ""
+
+msgid "Please choose at least one area."
+msgstr ""
+
+msgid "The import log table could not be created."
+msgstr ""
+
+msgid "No import is running."
+msgstr ""
+
+msgid "Imported from %s"
+msgstr ""
+
+msgid "Imported from %s. Needs SEO Toolkit Pro (pattern or regular expression), switched off."
+msgstr ""
+
+msgid "There is no import to undo."
+msgstr ""
+
+msgid "%s post or page"
+msgid_plural "%s posts and pages"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s category or tag"
+msgid_plural "%s categories and tags"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s author"
+msgid_plural "%s authors"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s redirect"
+msgid_plural "%s redirects"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "An import was interrupted. Continue it or undo it first."
+msgstr ""
+
+msgid "Until it is continued or undone (below), no new import can be started."
+msgstr ""
+
+msgid "Interrupted import from %1$s, started on %2$s. What it has taken over so far can be undone."
+msgstr ""
+
+msgid "Only redirects for an address are taken over. Conditions such as login, referrer or browser are not supported."
+msgstr ""
+
+msgid "Redirects only for logged-in or only for logged-out visitors are not supported."
+msgstr ""
+
+msgid "Only redirects to an address or with status 410 or 451 are taken over."
+msgstr ""
+
+msgid "No data from another SEO plugin found (Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO, Redirection)."
+msgstr ""
+
+msgid "The plugin Redirection is active as well. Both check every request for redirects; those of SEO Toolkit take effect first. Nothing is switched off."
+msgstr ""
+
+msgid "Import the redirects of Redirection"
+msgstr ""
+
+msgid "The analysis runs while you write (needs JavaScript). Without JavaScript, the lights appear in the list of posts after saving."
+msgstr ""
+
+msgid "Keyword"
+msgstr ""
+
+msgid "The content analysis checks keywords and readability while you write, in the sidebar “SEO” of the block editor and in the box “SEO” of the classic editor. All values are guide values."
+msgstr ""
+
+msgid "No content type shows the SEO fields. Switch them on under “Titles & Meta”."
+msgstr ""
+
+msgid "Content type"
+msgstr ""
+
+msgid "Minimum length (words)"
+msgstr ""
+
+msgid "Minimum length for %s in words"
+msgstr ""
+
+msgid "Switched off: no analysis in the editor, no columns in the list. 0 as minimum length skips the length check (useful for short landing pages)."
+msgstr ""
+
+msgid "Target school grade"
+msgstr ""
+
+msgid "For German texts (Vienna readability formula): up to this school grade the text counts as easy to read. 10 suits general texts, 12 to 14 technical texts for professionals. On its own, the formula never turns the light red."
+msgstr ""
+
+msgid "Lists"
+msgstr ""
+
+msgid "Columns"
+msgstr ""
+
+msgid "Show the columns SEO, readability and indexing in the lists of posts and pages"
+msgstr ""
+
+msgid "The lights in the lists are calculated when a post is saved. After changing the settings above, they update with the next save, or for all posts at once with the WP-CLI command wp seo-toolkit analysis run."
+msgstr ""
+
+msgid "Show in text"
+msgstr ""
+
+msgid "Show in text (%1$d of %2$d)"
+msgstr ""
+
+msgid "This passage was not found in the editor. It may come from a block, shortcode or page builder that is only filled in when the page is shown."
+msgstr ""
+
+msgid "Schema templates"
+msgstr ""
+
+msgid "Google no longer shows FAQ rich results in search (since May 2026). The marked-up questions still help visitors, other search engines and AI services that summarise answers."
+msgstr ""
+
+msgid "Job title"
+msgstr ""
+
+msgid "Image URL"
+msgstr ""
+
+msgid "SKU (article number)"
+msgstr ""
+
+msgid "GTIN / EAN"
+msgstr ""
+
+msgid "Brand"
+msgstr ""
+
+msgid "Price"
+msgstr ""
+
+msgid "Currency (EUR, CHF …)"
+msgstr ""
+
+msgid "Availability"
+msgstr ""
+
+msgid "Condition"
+msgstr ""
+
+msgid "Price valid until"
+msgstr ""
+
+msgid "Address of the offer"
+msgstr ""
+
+msgid "Average rating"
+msgstr ""
+
+msgid "Number of ratings"
+msgstr ""
+
+msgid "Single review: rating"
+msgstr ""
+
+msgid "Single review: author"
+msgstr ""
+
+msgid "Single review: text"
+msgstr ""
+
+msgid "Start (date and time)"
+msgstr ""
+
+msgid "End"
+msgstr ""
+
+msgid "Attendance"
+msgstr ""
+
+msgid "Venue"
+msgstr ""
+
+msgid "Street and number"
+msgstr ""
+
+msgid "Postcode"
+msgstr ""
+
+msgid "Town"
+msgstr ""
+
+msgid "Region / state"
+msgstr ""
+
+msgid "Country (AT, DE, CH …)"
+msgstr ""
+
+msgid "Address of the online event"
+msgstr ""
+
+msgid "Address of the ticket page"
+msgstr ""
+
+msgid "Tickets on sale from"
+msgstr ""
+
+msgid "Organizer"
+msgstr ""
+
+msgid "Website of the organizer"
+msgstr ""
+
+msgid "Performer"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Preparation time (minutes)"
+msgstr ""
+
+msgid "Cooking time (minutes)"
+msgstr ""
+
+msgid "Total time (minutes)"
+msgstr ""
+
+msgid "Servings"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Cuisine"
+msgstr ""
+
+msgid "Keywords (comma-separated)"
+msgstr ""
+
+msgid "Ingredients (one per line)"
+msgstr ""
+
+msgid "Steps (one per line)"
+msgstr ""
+
+msgid "Calories per serving (e.g. 320 kcal)"
+msgstr ""
+
+msgid "Date posted"
+msgstr ""
+
+msgid "Valid through"
+msgstr ""
+
+msgid "Employment type"
+msgstr ""
+
+msgid "Hiring organization"
+msgstr ""
+
+msgid "Website of the organization"
+msgstr ""
+
+msgid "Logo URL"
+msgstr ""
+
+msgid "Fully remote"
+msgstr ""
+
+msgid "Applicants from (country code)"
+msgstr ""
+
+msgid "Salary from"
+msgstr ""
+
+msgid "Salary up to"
+msgstr ""
+
+msgid "Salary currency"
+msgstr ""
+
+msgid "Salary per"
+msgstr ""
+
+msgid "Apply directly on this page"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Website of the provider"
+msgstr ""
+
+msgid "Course code"
+msgstr ""
+
+msgid "What is reviewed"
+msgstr ""
+
+msgid "Name of what is reviewed"
+msgstr ""
+
+msgid "Rating"
+msgstr ""
+
+msgid "Best possible rating (default 5)"
+msgstr ""
+
+msgid "Worst possible rating (default 1)"
+msgstr ""
+
+msgid "Review text"
+msgstr ""
+
+msgid "Operating system"
+msgstr ""
+
+msgid "Kind of service"
+msgstr ""
+
+msgid "Area served"
+msgstr ""
+
+msgid "Thumbnail URL"
+msgstr ""
+
+msgid "Upload date"
+msgstr ""
+
+msgid "Duration (minutes:seconds)"
+msgstr ""
+
+msgid "Address of the video file"
+msgstr ""
+
+msgid "Address of the video player"
+msgstr ""
+
+msgid "ISBN-13"
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Language (e.g. de)"
+msgstr ""
+
+msgid "Publisher"
+msgstr ""
+
+msgid "Works for"
+msgstr ""
+
+msgid "Profiles (one address per line)"
+msgstr ""
+
+msgid "Legal name"
+msgstr ""
+
+msgid "Telephone"
+msgstr ""
+
+msgid "VAT ID"
+msgstr ""
+
+msgid "In stock"
+msgstr ""
+
+msgid "Out of stock"
+msgstr ""
+
+msgid "Pre-order"
+msgstr ""
+
+msgid "Back order"
+msgstr ""
+
+msgid "Limited availability"
+msgstr ""
+
+msgid "Online only"
+msgstr ""
+
+msgid "In store only"
+msgstr ""
+
+msgid "Discontinued"
+msgstr ""
+
+msgid "Sold out"
+msgstr ""
+
+msgid "Pre-sale"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "Used"
+msgstr ""
+
+msgid "Refurbished"
+msgstr ""
+
+msgid "Scheduled"
+msgstr ""
+
+msgid "Rescheduled"
+msgstr ""
+
+msgid "Postponed"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "On site"
+msgstr ""
+
+msgid "Online"
+msgstr ""
+
+msgid "On site and online"
+msgstr ""
+
+msgid "Full time"
+msgstr ""
+
+msgid "Part time"
+msgstr ""
+
+msgid "Contractor"
+msgstr ""
+
+msgid "Temporary"
+msgstr ""
+
+msgid "Internship"
+msgstr ""
+
+msgid "Volunteer"
+msgstr ""
+
+msgid "Per day"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Hour"
+msgstr ""
+
+msgid "Day"
+msgstr ""
+
+msgid "Week"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Year"
+msgstr ""
+
+msgid "Hardcover"
+msgstr ""
+
+msgid "Paperback"
+msgstr ""
+
+msgid "E-book"
+msgstr ""
+
+msgid "Audiobook"
+msgstr ""
+
+msgid "Empty: title of the post"
+msgstr ""
+
+msgid "Empty: meta description of the page"
+msgstr ""
+
+msgid "Empty: social image of the page"
+msgstr ""
+
+msgid "Empty: address of the page"
+msgstr ""
+
+msgid "Empty: publication date of the post"
+msgstr ""
+
+msgid "Empty: author of the post"
+msgstr ""
+
+msgid "Empty: name of the website"
+msgstr ""
+
+msgid "Empty: address of the website"
+msgstr ""
+
+msgid "Empty: logo of the website"
+msgstr ""
+
+msgid "Empty: language of the website"
+msgstr ""
+
+msgid "Product (Product)"
+msgstr ""
+
+msgid "Event (Event)"
+msgstr ""
+
+msgid "Recipe (Recipe)"
+msgstr ""
+
+msgid "Job posting (JobPosting)"
+msgstr ""
+
+msgid "Course (Course)"
+msgstr ""
+
+msgid "Review (Review)"
+msgstr ""
+
+msgid "Software or app (SoftwareApplication)"
+msgstr ""
+
+msgid "Service (Service)"
+msgstr ""
+
+msgid "Video (VideoObject)"
+msgstr ""
+
+msgid "Book (Book)"
+msgstr ""
+
+msgid "Person (Person)"
+msgstr ""
+
+msgid "Organization (Organization)"
+msgstr ""
+
+msgid "For shopping results (merchant listing), Google also needs an image, a price above 0 and the currency."
+msgstr ""
+
+msgid "Google recommends a rating or a review in addition to the price."
+msgstr ""
+
+msgid "No rich result at Google: Google only shows events that take place on site. The data is still output as structured data."
+msgstr ""
+
+msgid "Please add the currency to the price."
+msgstr ""
+
+msgid "Google uses preparation and cooking time only together; otherwise give the total time."
+msgstr ""
+
+msgid "Calories need the number of servings."
+msgstr ""
+
+msgid "The description must not be the same as the job title."
+msgstr ""
+
+msgid "Google does not show stars for reviews of your own company (organization or local business) that you publish yourself."
+msgstr ""
+
+msgid "Google recommends the address of the video file or of the player."
+msgstr ""
+
+msgid "No rich result at Google, only structured data. It still helps search engines and AI services to understand the page."
+msgstr ""
+
+msgid "This is not valid JSON."
+msgstr ""
+
+msgid "Every node needs a @type."
+msgstr ""
+
+msgid "HTML and script tags are not allowed."
+msgstr ""
+
+msgid "At most 20,000 characters."
+msgstr ""
+
+msgid "At most 20 nodes."
+msgstr ""
+
+msgid "Schema types"
+msgstr ""
+
+msgid "Describe what this page is about: product, event, recipe, job and more. Required fields are marked with *. Incomplete types are not output."
+msgstr ""
+
+msgid "Add type"
+msgstr ""
+
+msgid "— Choose a type —"
+msgstr ""
+
+msgid "More fields"
+msgstr ""
+
+msgid "Complete: will be output."
+msgstr ""
+
+msgid "Missing, not output: %s"
+msgstr ""
+
+msgid "one of: %s"
+msgstr ""
+
+msgid "Not valid: %s"
+msgstr ""
+
+msgid "Template of this content type: %s. A type you add here replaces the template for this post."
+msgstr ""
+
+msgid "Own JSON-LD"
+msgstr ""
+
+msgid "For types not listed here. Valid JSON with @type; it becomes part of the structured data of the page."
+msgstr ""
+
+msgid "Valid."
+msgstr ""
+
+msgid "Schema types are a feature of SEO Toolkit Pro and need a valid licence. Your entries are kept but not output."
+msgstr ""
+
+msgid "Manage licence"
+msgstr ""
+
+msgid "At most 10 types per page."
+msgstr ""
+
+msgid "Default (from the page)"
+msgstr ""
+
+msgid "Title of the post"
+msgstr ""
+
+msgid "Excerpt"
+msgstr ""
+
+msgid "Publication date"
+msgstr ""
+
+msgid "Featured image"
+msgstr ""
+
+msgid "Address of the post"
+msgstr ""
+
+msgid "Custom field (key) …"
+msgstr ""
+
+msgid "Fixed value …"
+msgstr ""
+
+msgid "Template"
+msgstr ""
+
+msgid "For"
+msgstr ""
+
+msgid "Only with term"
+msgstr ""
+
+msgid "Taxonomy"
+msgstr ""
+
+msgid "slug, e.g. events"
+msgstr ""
+
+msgid "Slug of the term"
+msgstr ""
+
+msgid "Only with page template"
+msgstr ""
+
+msgid "Any"
+msgstr ""
+
+msgid "Remove template"
+msgstr ""
+
+msgid "No rich result at Google, only structured data."
+msgstr ""
+
+msgid "Value from"
+msgstr ""
+
+msgid "Key or value"
+msgstr ""
+
+msgid "A template adds a schema type to every post that matches: for example Event for all posts in the category “events”, or Product for a custom content type. Fields take their values from the post, from custom fields (also ACF, Meta Box, Pods) or from a fixed value. A type that an author adds in the editor replaces the template for that post. Incomplete types are not output."
+msgstr ""
+
+msgid "Add template"
+msgstr ""
+
+msgid "Group"
+msgstr ""
+
+msgid "All groups"
+msgstr ""
+
+msgid "and below"
+msgstr ""
+
+msgid "Regular expression"
+msgstr ""
+
+msgid "Stopped: too slow or faulty"
+msgstr ""
+
+msgid "Patterns, regular expressions and groups are features of SEO Toolkit Pro and need a valid licence. Existing rules keep working."
+msgstr ""
+
+msgid "The regular expression is not valid. Write it without delimiters, for example ^/old/(.*)$"
+msgstr ""
+
+msgid "At most 200 active pattern and regex redirects. Deactivate one first or save this one as inactive."
+msgstr ""
+
+msgid "The target would be matched by the same rule again. That would be an endless loop."
+msgstr ""
+
+msgid "This regular expression can become very slow with some addresses. It is stopped after 20 ms and then marked in the list; better write it more precisely."
+msgstr ""
+
+msgid "Kind of match"
+msgstr ""
+
+msgid "Exact address"
+msgstr ""
+
+msgid "Address and everything below (/old/*)"
+msgstr ""
+
+msgid "Below an address: /old/* to /new/$1 sends /old/a/b to /new/a/b. Regular expression without delimiters, checked against the path with leading slash, for example ^/blog/(\\d+)/(.*)$ to /news/$2. $1 to $9 insert the parts in brackets. At most 200 active pattern rules; each request checks them within 20 ms."
+msgstr ""
+
+msgid "No group"
+msgstr ""
+
+msgid "Preview matches"
+msgstr ""
+
+msgid "Preview: none of the recorded 404 addresses and sources of exact redirects match."
+msgstr ""
+
+msgid "Preview: %d known address matches, for example:"
+msgid_plural "Preview: %d known addresses match, for example:"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Groups"
+msgstr ""
+
+msgid "Collect redirects in groups, for example “Relaunch 2027”, and switch a whole group off and on."
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Delete group"
+msgstr ""
+
+msgid "Deleting a group keeps its redirects (without group)."
+msgstr ""
+
+msgid "Name of the new group"
+msgstr ""
+
+msgid "Relaunch 2027"
+msgstr ""
+
+msgid "Add group"
+msgstr ""
+
+msgid "Import and export (CSV)"
+msgstr ""
+
+msgid "Columns: source, target, code, type (exact, prefix or regex), keep_query (1 or 0), group, note. Comma or semicolon, with or without a header line, up to 10,000 lines. Existing redirects with the same source are skipped. Run a test first: it checks every line without saving anything."
+msgstr ""
+
+msgid "CSV file"
+msgstr ""
+
+msgid "Test run only"
+msgstr ""
+
+msgid "Upload"
+msgstr ""
+
+msgid "Export all redirects"
+msgstr ""
+
+msgid "Chains and loops"
+msgstr ""
+
+msgid "%d redirect now points directly to the final target."
+msgid_plural "%d redirects now point directly to the final target."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "No chains and no loops: every redirect leads directly to its target."
+msgstr ""
+
+msgid "A chain sends visitors through several redirects one after the other; search engines may stop following. Merging points every redirect of a chain directly to the final target. Loops cannot be merged: change or delete one of their redirects."
+msgstr ""
+
+msgid "Loop:"
+msgstr ""
+
+msgid "Merge all chains"
+msgstr ""
+
+msgid "Please choose a CSV file of at most 5 MB."
+msgstr ""
+
+msgid "source missing"
+msgstr ""
+
+msgid "unknown type"
+msgstr ""
+
+msgid "address cannot be redirected"
+msgstr ""
+
+msgid "target missing or invalid"
+msgstr ""
+
+msgid "invalid status code"
+msgstr ""
+
+msgid "loop"
+msgstr ""
+
+msgid "loop with an existing redirect"
+msgstr ""
+
+msgid "invalid regular expression"
+msgstr ""
+
+msgid "more than 200 active pattern rules"
+msgstr ""
+
+msgid "target is matched again (loop)"
+msgstr ""
+
+msgid "needs a valid licence"
+msgstr ""
+
+msgid "could not be saved"
+msgstr ""
+
+msgid "Test run"
+msgstr ""
+
+msgid "%1$s of %2$s lines checked …"
+msgstr ""
+
+msgid "The import stopped. Reload the page to continue."
+msgstr ""
+
+msgid "Would be imported: %s"
+msgstr ""
+
+msgid "Imported: %s"
+msgstr ""
+
+msgid "Already there (skipped): %s"
+msgstr ""
+
+msgid "Errors: %s"
+msgstr ""
+
+msgid "The file has more than 10,000 lines; only the first 10,000 are used."
+msgstr ""
+
+msgid "Lines with errors"
+msgstr ""
+
+msgid "Line %1$d %2$s: %3$s"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Keep entries for"
+msgstr ""
+
+msgid "days since the last hit (0 = no limit)"
+msgstr ""
+
+msgid "Do not record these addresses"
+msgstr ""
+
+msgid "One path per line; * stands for any characters. At most 100 lines."
+msgstr ""
+
+msgid "Export as CSV"
+msgstr ""
+
+msgid "This redirect uses a pattern or a regular expression and cannot be changed here. You can delete it."
+msgstr ""
+
+msgid "The preview is available for patterns and regular expressions."
+msgstr ""
+
+msgid "News sitemap"
+msgstr ""
+
+msgid "For publishers in Google News: lists the posts of the last 48 hours (at most 1,000) with name of the publication, language, date and title. Add its address in the Search Console. Nothing is sent to other services."
+msgstr ""
+
+msgid "The news and video sitemaps are features of SEO Toolkit Pro and need a valid licence. Your settings are kept."
+msgstr ""
+
+msgid "Create a news sitemap"
+msgstr ""
+
+msgid "Name of the publication"
+msgstr ""
+
+msgid "Exactly as it appears in Google News. Empty: name of the website."
+msgstr ""
+
+msgid "Only these categories"
+msgstr ""
+
+msgid "None selected: all categories."
+msgstr ""
+
+msgid "Video sitemap"
+msgstr ""
+
+msgid "Lists posts with embedded videos from YouTube or Vimeo and videos from the media library, with title, description and preview image, so that they can appear in the video search. Videos are found when a post is saved; existing posts are checked in the background after switching it on."
+msgstr ""
+
+msgid "Existing posts are still being checked …"
+msgstr ""
+
+msgid "Create a video sitemap"
+msgstr ""
+
+msgid "Details from YouTube and Vimeo"
+msgstr ""
+
+msgid "Fetch title, preview image and length via oEmbed"
+msgstr ""
+
+msgid "External service: when a post with a new video is saved, the website asks youtube.com or vimeo.com once for the details of that video (address of the video only). Off: YouTube preview images come from i.ytimg.com without a request; Vimeo videos then need a featured image, otherwise they are left out."
+msgstr ""
+
+msgid "Internal links"
+msgstr ""
+
+msgid "Posts on similar topics that this text does not link to yet. Copy the address and set the link on a fitting phrase."
+msgstr ""
+
+msgid "Find suggestions"
+msgstr ""
+
+msgid "Update suggestions"
+msgstr ""
+
+msgid "Searching …"
+msgstr ""
+
+msgid "No fitting posts found. Main keyword and headings help."
+msgstr ""
+
+msgid "Copy link"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Anchor text: %s"
+msgstr ""
+
+msgid "(appears in your text)"
+msgstr ""
+
+msgid "The link index is still being built (%1$s of %2$s posts). Suggestions get better afterwards."
+msgstr ""
+
+msgid "Link suggestions are a feature of SEO Toolkit Pro and need a valid licence."
+msgstr ""
+
+msgid "The suggestions could not be loaded."
+msgstr ""
+
+msgid "The link index is being built: %1$s of %2$s posts."
+msgstr ""
+
+msgid "%s post has no internal link from other posts."
+msgid_plural "%s posts have no internal link from other posts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Show orphaned content"
+msgstr ""
+
+msgid "Orphaned content and link suggestions are features of SEO Toolkit Pro and need a valid licence."
+msgstr ""
+
+msgid "Orphaned content"
+msgstr ""
+
+msgid "Published, indexable posts and pages that no other post links to. Search engines and visitors find them only through menus, archives or the sitemap. Links from menus and widgets do not count here. Link to them from posts on related topics; the editor panel “Internal links” suggests fitting posts."
+msgstr ""
+
+msgid "The link index is being built: %1$s of %2$s posts. Until then the list can contain posts that do have links."
+msgstr ""
+
+msgid "No orphaned content: every post gets at least one link from another post."
+msgstr ""
+
+msgid "%s post without incoming link"
+msgid_plural "%s posts without incoming link"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "View"
+msgstr ""
+
+msgid "SEO title missing"
+msgstr ""
+
+msgid "SEO title used more than once"
+msgstr ""
+
+msgid "Meta description missing"
+msgstr ""
+
+msgid "Meta description used more than once"
+msgstr ""
+
+msgid "Text too short"
+msgstr ""
+
+msgid "No main keyword"
+msgstr ""
+
+msgid "Main keyword used more than once"
+msgstr ""
+
+msgid "Images without alt text"
+msgstr ""
+
+msgid "Internal link leads nowhere"
+msgstr ""
+
+msgid "Internal link to unpublished content"
+msgstr ""
+
+msgid "Internal link to a redirected address"
+msgstr ""
+
+msgid "Structured data incomplete"
+msgstr ""
+
+msgid "Noindex page with internal links"
+msgstr ""
+
+msgid "Redirect chain"
+msgstr ""
+
+msgid "Redirect loop"
+msgstr ""
+
+msgid "Redirect #%d"
+msgstr ""
+
+msgid "Site audit"
+msgstr ""
+
+msgid "Running: %1$s of %2$s posts checked."
+msgstr ""
+
+msgid "No site audit yet."
+msgstr ""
+
+msgid "Open site audit"
+msgstr ""
+
+msgid "Last check %1$s: %2$s errors, %3$s warnings, %4$s notes."
+msgstr ""
+
+msgid "Checks all published posts and pages in the background: missing or duplicate titles and descriptions, short texts, missing or duplicate main keywords, images without alt text, internal links that lead nowhere or to redirected addresses, noindex pages with internal links, redirect chains and incomplete structured data. Nothing is fetched from the internet; links are checked against the database and the redirects."
+msgstr ""
+
+msgid "The site audit is a feature of SEO Toolkit Pro and needs a valid licence."
+msgstr ""
+
+msgid "Schedule"
+msgstr ""
+
+msgid "Run the site audit once a week in the background"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "All severities"
+msgstr ""
+
+msgid "All checks"
+msgstr ""
+
+msgid "No findings."
+msgstr ""
+
+msgid "Start the first check with “Check now”."
+msgstr ""
+
+msgid "%s finding"
+msgid_plural "%s findings"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Severity"
+msgstr ""
+
+msgid "Finding"
+msgstr ""
+
+msgid "Where"
+msgstr ""
+
+msgid "Locations, opening hours and the LocalBusiness schema follow in a later version (Local SEO in SEO Toolkit Pro). Until then the website is marked as an organization."
+msgstr ""
+
+#: includes/redirects/class-redirects-pro.php
+msgid "Groups are a feature of SEO Toolkit Pro and need a valid licence. Existing rules keep working."
+msgstr ""
+
+#: includes/ai/class-ai-client.php
+msgid "AI suggestions need WordPress 7.0 or later."
+msgstr ""
+
+#. translators: %s: error message of WordPress or the AI provider
+#: includes/ai/class-ai-client.php
+#, php-format
+msgid "The AI provider reports: %s"
+msgstr ""
+
+#: includes/ai/class-ai-client.php
+msgid "The answer of the AI provider could not be read. Please try again."
+msgstr ""
+
+#: includes/ai/class-ai-client.php
+msgid "The AI provider returned no suggestion. Please try again."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "You may not use AI suggestions."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "AI suggestions are switched off or no AI provider is connected under Settings → Connectors."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "This post is private or password protected. Its content will be sent to your AI provider. Continue?"
+msgstr ""
+
+#. translators: %s: number of minutes
+#: includes/ai/class-ai-rest.php
+#, php-format
+msgid "You have reached the hourly limit for AI suggestions. Try again in %s minute."
+msgid_plural "You have reached the hourly limit for AI suggestions. Try again in %s minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/ai/class-ai-rest.php
+msgid "No AI provider is connected under Settings → Connectors."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "This file is not an image."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "The image file could not be read."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "The image file is not stored on this server (for example because it was moved to cloud storage)."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "Only JPEG, PNG, WebP and GIF images can be described."
+msgstr ""
+
+#: includes/ai/class-ai-rest.php
+msgid "The image is larger than 5 MB."
+msgstr ""
+
+#. translators: %s: installed WordPress version
+#: includes/ai/class-ai-tab.php
+#, php-format
+msgid "AI suggestions use the AI connections of WordPress, which are available from WordPress 7.0. This website runs WordPress %s."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Connection"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "SEO Toolkit does not store an API key and does not talk to an AI provider itself. It uses the AI provider you set up once for the whole website under Settings → Connectors, and you pay the provider directly."
+msgstr ""
+
+#. translators: %s: names of the connected AI providers
+#: includes/ai/class-ai-tab.php
+#, php-format
+msgid "Connected: %s"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Test connection"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "No AI provider is connected yet. Install the plugin of your provider (for example “AI Provider for Anthropic”) and enter your API key under Settings → Connectors."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Show “Suggest” buttons for SEO title, description, social texts and alt texts"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Nothing is sent without a click: not when saving, publishing, importing or in the background. A suggestion only lands in the field when you click it, and it is saved only when you save the post."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Suggestions per user and hour"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Protects against unexpected costs. 0 = no limit."
+msgstr ""
+
+#. translators: %s: link to the tab "Roles"
+#: includes/ai/class-ai-tab.php
+#, php-format
+msgid "Who may use AI suggestions is set in %s (default: administrators and editors)."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Privacy and costs"
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "For a title or description: the post title, the text of the post, the focus keyword, the name of the website and the language go to the AI provider of the connection. For an alt text: the image and its file name."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "Never sent: user names, email addresses, comments or other posts. For private and password-protected posts you are asked first."
+msgstr ""
+
+#: includes/ai/class-ai-tab.php
+msgid "The terms and privacy policy of your AI provider apply. A typical suggestion costs a fraction of a cent up to a few cents, depending on the model."
+msgstr ""
+
+#. translators: 1: number of suggestions, 2: number of errors
+#: includes/ai/class-ai-tab.php
+#, php-format
+msgid "This month: %1$s suggestions, %2$s errors."
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Suggest"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Suggest alt text"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Asking the AI …"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Click a suggestion to use it:"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Use"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Discard"
+msgstr ""
+
+#. translators: %d: number of characters
+#: includes/ai/class-ai.php
+#, php-format
+msgid "%d characters"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Send anyway"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "The suggestion failed."
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Save the image first."
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "AI suggestion"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Testing …"
+msgstr ""
+
+#. translators: %s: sample suggestion returned by the AI
+#: includes/ai/class-ai.php
+#, php-format
+msgid "The connection works. Sample: %s"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Needs WordPress 7.0 or later"
+msgstr ""
+
+#: includes/ai/class-ai.php
+msgid "Not set up (switch on and connect an AI provider under Settings → Connectors)"
+msgstr ""
+
+#. translators: 1: names of the connected AI providers, 2: number of suggestions this month
+#: includes/ai/class-ai.php
+#, php-format
+msgid "%1$s, %2$s suggestion this month"
+msgid_plural "%1$s, %2$s suggestions this month"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/core/class-roles.php
+msgid "Use AI suggestions"
+msgstr ""
+
+#: includes/core/class-roles.php
+msgid "Choose which roles may manage the SEO Toolkit, edit the SEO fields of posts and use AI suggestions. Administrators can always manage the SEO Toolkit."
+msgstr ""
+
+#: includes/core/class-admin.php
+msgid "Suggestions for titles, descriptions and alt texts through the AI connections of WordPress (from WordPress 7.0)."
+msgstr ""
+
+#: includes/bulk/class-bulk-csv.php
+msgid "The first line needs the column names (at least id or url)."
+msgstr ""
+
+#: includes/bulk/class-bulk-csv.php
+msgid "Post or term not found."
+msgstr ""
+
+#: includes/bulk/class-bulk-csv.php
+msgid "You may not edit this item."
+msgstr ""
+
+#. translators: %d: number of characters
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "SEO title longer than %d characters"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Description missing"
+msgstr ""
+
+#. translators: %d: number of characters
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Description shorter than %d characters"
+msgstr ""
+
+#. translators: %d: number of characters
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Description longer than %d characters"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Description used more than once"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Set to noindex"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Content analysis red"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Focus keyword"
+msgstr ""
+
+#. translators: %s: title of the post
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Select %s"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Could be better"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Needs work"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Nothing found for this selection."
+msgstr ""
+
+#. translators: %d: number of changed fields
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%d unsaved changes"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "No changes."
+msgstr ""
+
+#. translators: %d: number of saved fields
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%d changes saved."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Saving failed."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Undoing …"
+msgstr ""
+
+#. translators: %d: number of restored fields
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%d fields restored."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Select rows first, and at least one field. With “Only empty fields” rows that already have a value are skipped."
+msgstr ""
+
+#. translators: %d: number of requests
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%d requests go to your AI provider and are charged there. Private and password-protected posts are included."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Start now"
+msgstr ""
+
+#. translators: 1: done requests, 2: all requests
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%1$d of %2$d suggestions …"
+msgstr ""
+
+#. translators: 1: suggestions, 2: errors
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Done: %1$d suggestions, %2$d errors. Use them, then save all changes."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Stopped."
+msgstr ""
+
+#. translators: 1: processed rows, 2: all rows
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%1$d of %2$d rows …"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Bulk editing"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Edit SEO titles, meta descriptions, focus keywords and noindex of many posts or terms at once. Empty fields use the templates of “Titles & meta”. Changed fields are marked; nothing is saved before you click “Save all changes”."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Content type or taxonomy"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Search in titles"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Rows per page"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "AI suggestions for selected rows"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Tick rows in the table, choose the fields and start. The suggestions appear below the fields; use them one by one or all at once, then save. One request per field and row, three at a time."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Only empty fields"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "At most"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "requests per run"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Create suggestions"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Stop"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Retry failed"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Use all suggestions"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "AI suggestions for many posts at once: switch on “AI suggestions” in the tab of the same name and connect an AI provider under Settings → Connectors (WordPress 7.0 or later)."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Save all changes"
+msgstr ""
+
+#. translators: 1: number of changed fields, 2: date and time
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Last change: %1$s fields on %2$s."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "CSV export and import"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "The file could not be read (CSV up to 10 MB)."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Comma (,)"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Semicolon (;) for Excel in German"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Export this selection"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Columns: id, type, url, title, seo_title, description, focus_keyword, noindex, canonical, og_title, og_description. When importing, an empty cell leaves the field as it is, a cell with only “-” empties it. Rows are matched by id and type, otherwise by url."
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Dry run first (counts, changes nothing)"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Upload CSV"
+msgstr ""
+
+#: includes/bulk/class-bulk-table.php
+msgid "Dry run"
+msgstr ""
+
+#. translators: 1: number of rows, 2: number of changed fields, 3: rows without changes, 4: errors
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%1$s rows: %2$s fields would change, %3$s rows unchanged, %4$s errors."
+msgstr ""
+
+#. translators: 1: number of rows, 2: number of changed fields, 3: rows without changes, 4: errors
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "%1$s rows: %2$s fields changed, %3$s rows unchanged, %4$s errors."
+msgstr ""
+
+#. translators: %s: maximum number of rows
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Only the first %s rows were read."
+msgstr ""
+
+#. translators: 1: line number, 2: error
+#: includes/bulk/class-bulk-table.php
+#, php-format
+msgid "Line %1$s: %2$s"
+msgstr ""
+
+#. translators: %d: maximum number of changes
+#: includes/bulk/class-bulk.php
+#, php-format
+msgid "At most %d changes per request."
+msgstr ""
+
+#: includes/bulk/class-bulk.php
+msgid "Invalid change."
+msgstr ""
+
+#: includes/bulk/class-bulk.php
+msgid "The item does not exist."
+msgstr ""
+
+#: includes/bulk/class-bulk.php
+msgid "There is nothing to undo."
+msgstr ""
+
+#: includes/bulk/class-bulk.php
+msgid "There is no CSV import waiting."
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "GTIN or MPN"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "product image"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "brand"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "MPN (manufacturer part number)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "For Google merchant listings when there is no GTIN."
+msgstr ""
+
+#. translators: %s: list of missing data, e.g. "GTIN or MPN, brand"
+#: includes/woocommerce/class-wc-fields.php
+#, php-format
+msgid "For Google merchant listings this product lacks: %s."
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "No return"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "This product cannot be returned (for example made to order or perishable). Shown to Google instead of the return policy of the shop."
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "Own delivery time from (days)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "Own delivery time to (days)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "Empty: the delivery time of the shipping settings in SEO Toolkit applies."
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "MPN"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "Like the product"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "GTIN"
+msgstr ""
+
+#: includes/woocommerce/class-wc-fields.php
+msgid "No GTIN"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Checklist for Google merchant listings"
+msgstr ""
+
+#. translators: 1: products without GTIN or MPN, 2: all products
+#: includes/woocommerce/class-wc-tab.php
+#, php-format
+msgid "%1$s of %2$s products without GTIN or MPN"
+msgstr ""
+
+#. translators: %s: number of products
+#: includes/woocommerce/class-wc-tab.php
+#, php-format
+msgid "%s products without product image"
+msgstr ""
+
+#. translators: %s: number of products
+#: includes/woocommerce/class-wc-tab.php
+#, php-format
+msgid "%s products on noindex automatically (hidden or out of stock)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Shipping: set up"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Shipping: not set up yet – Google then shows no shipping costs"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Returns: set up"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Returns: not set up yet"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "GTIN: the field “GTIN, UPC, EAN or ISBN” of WooCommerce in the inventory tab of a product. MPN and condition are in the same tab, the exceptions for returns and delivery time in the shipping tab."
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Product data"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Default brand"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "For products without a brand of their own, for example your own label."
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Product reviews in the schema (only when reviews are switched on in WooCommerce)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Set out-of-stock products to noindex (default off: Google shows them as “out of stock”)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Column “GTIN” in the product list"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Hidden products (catalog visibility “hidden”) are always set to noindex and left out of the sitemap; cart, checkout and my account never appear in the sitemap."
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Shipping"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "One line per shipping zone. Google shows the shipping costs and delivery time next to your products. Countries as codes separated by commas (AT, DE, CH). Empty lines are ignored."
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Countries"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Shipping costs"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Free from"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Handling (days)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Transit (days)"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Handling from"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Handling to"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Transit from"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Transit to"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Returns"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Tell Google the return policy of the shop"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Within a time limit"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Without time limit"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "No returns"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Days"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "The right of withdrawal in the EU is 14 days."
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Return costs"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Free for the customer"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "The customer pays the return shipping"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Return by"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "Mail"
+msgstr ""
+
+#: includes/woocommerce/class-wc-tab.php
+msgid "In the shop"
+msgstr ""
+
+#: includes/core/class-admin.php
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Monday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Tuesday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Wednesday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Thursday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Friday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Saturday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Sunday"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Closed"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Open"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Open 24 hours"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "opens"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "closes"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Up to three time spans per day, for example 08:00–12:00 and 14:00–18:00. Past midnight in one span: 18:00–02:00."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Name of the business"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Type of business"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Local business (general)"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "The most specific type helps search engines most."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Postal code"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "City"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Region or state"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Country code"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Coordinates"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Find on OpenStreetMap"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Latitude and longitude, for example copied from a map. Optional but recommended by Google; the plugin does not look them up itself."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Phone"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Email"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Also in the schema (visible to search engines)"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Page of this location"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "— None —"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "The location appears in the schema of this page and of the front page."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Price range"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "For example €€ or 10–30 €."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Austrian, Italian"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Only for food and drink."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Vienna and surroundings"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Profiles"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Opening hours"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Special opening hours"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Holidays, company holidays, events. Special hours win over the regular ones; past entries disappear automatically."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "From"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "To"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Or open"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Departments"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Parts with their own opening hours, for example a workshop or a pharmacy counter. Leave the name empty to remove one."
+msgstr ""
+
+#. translators: %d: number of the department
+#: includes/local/class-local-tab.php
+#, php-format
+msgid "Department %d"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "name and address (required)"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "phone"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "coordinates"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "opening hours"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Local SEO"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Address, phone and opening hours for search engines (LocalBusiness schema) and for visitors (blocks “Address”, “Opening hours” and “Open now”). Maintained once, always the same everywhere."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Number of locations"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "One location"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Several locations"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Link “Plan route” opens"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Location"
+msgstr ""
+
+#. translators: %s: list of missing data
+#: includes/local/class-local-tab.php
+#, php-format
+msgid "Still missing: %s."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Locations"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Add location"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Still missing"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "No locations yet."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Preview of the schema"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "The title above is the name of the location. The featured image becomes its image in the schema."
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Food and drink"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Restaurant"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Café"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Bar or pub"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Bakery"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Snack bar, fast food"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Ice cream parlour"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Winery"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Brewery"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Health"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Dentist"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Doctor’s practice"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Clinic"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Pharmacy"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Optician"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Physiotherapy"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Veterinarian"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Beauty and wellness"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Hairdresser"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Beauty salon"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Nail studio"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Day spa"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Tattoo studio"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Gym"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Trades and craft"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Electrician"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Plumber"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Heating and air conditioning"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Roofer"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Painter"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Locksmith"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Building contractor"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Removal company"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Car repair shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Body shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Car dealer"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Shops"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Shop (general)"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Clothing store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Shoe store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Book store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Electronics store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Furniture store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Garden centre"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Grocery store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Hardware store"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Jeweller"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Sports shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Florist"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Bike shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Pet shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Toy shop"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Services"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Service provider"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Lawyer"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Tax adviser, accountant"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Estate agent"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Insurance agency"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Financial services"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Travel agency"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Employment agency"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Dry cleaner, laundry"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Child care"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Car rental"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Leisure and accommodation"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Hotel"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Guest house, B&B"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Hostel"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Campsite"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Cinema"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Night club"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Bowling alley"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Tourist information"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Edit location"
+msgstr ""
+
+#: includes/local/class-local-tab.php
+msgid "Saved. Some opening hours were not valid (overlapping, missing or equal times) and that day is now closed. Please check them."
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Address, phone and a link to plan the route (Local SEO)."
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Opening hours with special hours of the next 14 days (Local SEO)."
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Open now"
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Shows whether the business is open right now (Local SEO)."
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "First location"
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Plan route"
+msgstr ""
+
+#. translators: %s: closing time, e.g. 18:00
+#: includes/local/class-local-blocks.php
+#, php-format
+msgid "Open now, until %s"
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Closed now"
+msgstr ""
+
+#: includes/local/class-local-blocks.php
+msgid "Locations, opening hours and the LocalBusiness schema come with Local SEO in SEO Toolkit Pro (tab “Local SEO”). Without it the website is marked as an organization."
+msgstr ""

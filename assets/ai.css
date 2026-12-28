@@ -1,0 +1,70 @@
+/* KI-Vorschlaege (assets/ai.js) in Seitenleiste, Metabox, Mediathek und Bild-Block. */
+.wp360-st-ai {
+	margin: 6px 0 12px;
+}
+
+.wp360-st-ai-hint {
+	margin: 8px 0 4px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.wp360-st-ai-item {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+	width: 100%;
+	box-sizing: border-box;
+	margin: 4px 0;
+	padding: 6px 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 2px;
+	background: #fff;
+	text-align: start;
+	font: inherit;
+	color: #1e1e1e;
+}
+
+.wp360-st-ai-pick {
+	cursor: pointer;
+}
+
+.wp360-st-ai-pick:hover,
+.wp360-st-ai-pick:focus {
+	border-color: #a21caf;
+	outline: none;
+	box-shadow: 0 0 0 1px #a21caf;
+}
+
+.wp360-st-ai-text {
+	flex: 1 1 12em;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.wp360-st-ai-chars {
+	font-size: 11px;
+	color: #646970;
+	white-space: nowrap;
+}
+
+.wp360-st-ai-error {
+	margin: 6px 0;
+	color: #b32d2e;
+}
+
+.wp360-st-status.is-error {
+	color: #b32d2e;
+}
+
+/* Mediathek: unter dem Feld, in der Spalte der Eingabefelder. */
+.attachment-details .wp360-st-ai {
+	clear: both;
+}
+
+@media (min-width: 641px) {
+	.attachment-details .attachment-info .wp360-st-ai {
+		margin-inline-start: 35%;
+	}
+}

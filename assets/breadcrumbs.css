@@ -1,0 +1,27 @@
+/* 360 Orbit SEO Toolkit: Breadcrumbs einzeilig, ohne Aufzaehlungszeichen; Farben und Schrift vom Theme. */
+.wp360-st-breadcrumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.4em;
+}
+
+.wp360-st-breadcrumbs ol {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.4em;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wp360-st-breadcrumbs li {
+	margin: 0;
+	padding: 0;
+}
+
+.wp360-st-breadcrumbs li::before,
+.wp360-st-breadcrumbs li::marker {
+	content: none;
+}

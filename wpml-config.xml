@@ -1,0 +1,14 @@
+<wpml-config>
+	<admin-texts>
+		<key name="wp360_st_settings">
+			<key name="meta">
+				<key name="templates">
+					<key name="*">
+						<key name="title" />
+						<key name="description" />
+					</key>
+				</key>
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>

@@ -1,0 +1,594 @@
+/**
+ * 360 Orbit SEO Toolkit: Seitenleiste „SEO“ und Vorschauen im Editor.
+ * Farben des Editors (wp-components); Vorschauen nachempfunden, nicht kopiert.
+ */
+.wp360-st-sidebar .wp360-st-tabs .components-tab-panel__tabs {
+	border-bottom: 1px solid #e0e0e0;
+	overflow-x: auto;
+}
+
+/* Vier und mehr Reiter (Module haengen eigene an) passen so in die Seitenleiste. */
+.wp360-st-sidebar .wp360-st-tabs .components-tab-panel__tabs-item {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding-left: 8px;
+	padding-right: 8px;
+}
+
+.wp360-st-tab {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 16px;
+}
+
+.wp360-st-tab .components-panel__body.wp360-st-extra-panel {
+	margin: 0 -16px;
+}
+
+.wp360-st-field {
+	position: relative;
+}
+
+.wp360-st-variable-menu {
+	margin-top: 4px;
+}
+
+.wp360-st-variable-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	max-width: 260px;
+	padding: 8px;
+}
+
+.wp360-st-sidebar input::placeholder,
+.wp360-st-sidebar textarea::placeholder {
+	color: #757575;
+	opacity: 1;
+}
+
+/* Vorschau in der Ergebnisseite */
+.wp360-st-preview-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.wp360-st-preview-title {
+	margin: 0;
+	font-size: 11px;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.wp360-st-switch {
+	display: inline-flex;
+	gap: 4px;
+}
+
+.wp360-st-snippet {
+	padding: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	font-family: Arial, sans-serif;
+	overflow-wrap: anywhere;
+}
+
+.wp360-st-snippet.is-mobile {
+	max-width: 360px;
+}
+
+.wp360-st-snippet__site {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 4px;
+	line-height: 1.3;
+}
+
+.wp360-st-snippet__name {
+	color: #202124;
+	font-size: 14px;
+}
+
+.wp360-st-snippet__url {
+	color: #4d5156;
+	font-size: 12px;
+}
+
+.wp360-st-snippet__title {
+	margin: 0 0 4px;
+	color: #1a0dab;
+	font-size: 20px;
+	line-height: 1.3;
+}
+
+.wp360-st-snippet__desc {
+	margin: 0;
+	color: #4d5156;
+	font-size: 14px;
+	line-height: 1.58;
+}
+
+.wp360-st-snippet .is-template {
+	opacity: 0.6;
+}
+
+.wp360-st-snippet__desc.is-empty {
+	font-style: italic;
+}
+
+.wp360-st-snippet[aria-busy="true"] {
+	opacity: 0.75;
+}
+
+/* Laengenbalken */
+.wp360-st-length {
+	margin-top: 8px;
+}
+
+.wp360-st-length__track {
+	height: 4px;
+	border-radius: 2px;
+	background: #e0e0e0;
+	overflow: hidden;
+}
+
+.wp360-st-length__track span {
+	display: block;
+	height: 100%;
+	background: #757575;
+}
+
+.wp360-st-length.is-good .wp360-st-length__track span {
+	background: #008a20;
+}
+
+.wp360-st-length.is-short .wp360-st-length__track span {
+	background: #dba617;
+}
+
+.wp360-st-length.is-long .wp360-st-length__track span {
+	background: #d63638;
+}
+
+.wp360-st-length__label {
+	margin: 4px 0 0;
+	color: #757575;
+	font-size: 12px;
+}
+
+.wp360-st-length.is-long .wp360-st-length__label {
+	color: #b32d2e;
+}
+
+/* Bilder */
+.wp360-st-image__label {
+	margin: 0 0 8px;
+	font-size: 11px;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.wp360-st-image img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin-bottom: 8px;
+	border-radius: 2px;
+}
+
+.wp360-st-image__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+/* Karten fuer soziale Netzwerke */
+.wp360-st-card__box {
+	margin-top: 8px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+	overflow: hidden;
+}
+
+.wp360-st-card.is-x .wp360-st-card__box {
+	border-radius: 12px;
+}
+
+.wp360-st-card__image {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1.91 / 1;
+	object-fit: cover;
+	background: #e0e0e0;
+}
+
+.wp360-st-card__image.is-empty {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #757575;
+	font-size: 12px;
+}
+
+.wp360-st-card__text {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 8px 12px;
+	font-family: Helvetica, Arial, sans-serif;
+	overflow-wrap: anywhere;
+}
+
+.wp360-st-card__host {
+	color: #606770;
+	font-size: 12px;
+	text-transform: uppercase;
+}
+
+.wp360-st-card__title {
+	color: #1d2129;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.wp360-st-card__desc {
+	display: -webkit-box;
+	color: #606770;
+	font-size: 13px;
+	line-height: 1.4;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+/* Erweitert */
+.wp360-st-robots {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.wp360-st-robots legend {
+	margin-bottom: 8px;
+	font-size: 11px;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+/* Metabox im klassischen Editor, Felder bei Begriffen */
+.wp360-st-classic {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.wp360-st-classic__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 0 -12px;
+	padding: 0 12px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.wp360-st-classic__tabs [role="tab"] {
+	padding: 8px 0;
+	border-bottom: 2px solid transparent;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+.wp360-st-classic__tabs [role="tab"][aria-selected="true"] {
+	border-bottom-color: #2271b1;
+	font-weight: 600;
+}
+
+.wp360-st-classic__panel {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	max-width: 720px;
+}
+
+/* display: flex der Bereiche ueberstimmt sonst das hidden-Attribut. */
+.wp360-st-classic [hidden],
+.wp360-st-classic__variables[hidden] {
+	display: none;
+}
+
+.wp360-st-classic.has-tabs .wp360-st-classic__heading {
+	display: none;
+}
+
+.wp360-st-classic__field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+}
+
+.wp360-st-classic__field label {
+	font-weight: 600;
+}
+
+.wp360-st-classic__field label:has(input[type="checkbox"]),
+.wp360-st-robots label {
+	font-weight: 400;
+}
+
+.wp360-st-classic input::placeholder,
+.wp360-st-classic textarea::placeholder,
+.wp360-st-term-heading ~ tr input::placeholder,
+.wp360-st-term-heading ~ tr textarea::placeholder,
+#wp360-st-profile + input + table input::placeholder,
+#wp360-st-profile + input + table textarea::placeholder {
+	color: #757575;
+	opacity: 1;
+}
+
+.wp360-st-classic__variables {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+}
+
+.wp360-st-classic__x summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.wp360-st-classic .wp360-st-card {
+	max-width: 520px;
+}
+
+.wp360-st-length__label.is-error {
+	color: #b32d2e;
+}
+
+.wp360-st-term-heading h2 {
+	margin: 0;
+}
+
+/* Reiter „Analyse“ (Modul analysis); Ampelfarben neutral, nicht in der Markenfarbe. */
+.wp360-st-analysis {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.wp360-st-analysis-keyword {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #e0e0e0;
+	margin-bottom: 8px;
+}
+
+.wp360-st-analysis-keyword .components-button.is-link {
+	align-self: flex-start;
+}
+
+.wp360-st-analysis-lights {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 8px;
+}
+
+.wp360-st-analysis-light {
+	display: grid;
+	grid-template-columns: 10px 1fr auto;
+	align-items: center;
+	gap: 8px;
+}
+
+.wp360-st-analysis-light__text strong {
+	margin-right: 6px;
+}
+
+.wp360-st-analysis-light__score {
+	color: #757575;
+	white-space: nowrap;
+}
+
+.wp360-st-analysis-light__dot,
+.wp360-st-analysis-check__dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	flex: none;
+	background: #c3c4c7;
+}
+
+.wp360-st-analysis-check__dot {
+	margin-top: 5px;
+}
+
+.wp360-st-analysis-light--green .wp360-st-analysis-light__dot,
+.wp360-st-analysis-check--good .wp360-st-analysis-check__dot {
+	background: #00a32a;
+}
+
+.wp360-st-analysis-light--yellow .wp360-st-analysis-light__dot,
+.wp360-st-analysis-check--improve .wp360-st-analysis-check__dot {
+	background: #dba617;
+}
+
+.wp360-st-analysis-light--red .wp360-st-analysis-light__dot,
+.wp360-st-analysis-check--problem .wp360-st-analysis-check__dot {
+	background: #d63638;
+}
+
+.wp360-st-analysis-checks {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wp360-st-analysis-check {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	margin: 0 0 10px;
+	line-height: 1.5;
+}
+
+.wp360-st-analysis .components-panel__body {
+	margin: 0 -16px;
+}
+
+.wp360-st-analysis-loading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.wp360-st-analysis-busy,
+.wp360-st-analysis-note {
+	color: #757575;
+}
+
+/* „Im Text zeigen“ unter einer Pruefung (T28a). */
+.wp360-st-analysis-spot {
+	display: block;
+	margin-top: 2px;
+}
+
+.wp360-st-analysis-spot .components-button.is-link,
+.wp360-st-analysis-spot .button-link {
+	font-size: 12px;
+	text-align: left;
+}
+
+.wp360-st-analysis-spot__missing {
+	display: block;
+	color: #757575;
+	font-size: 12px;
+}
+
+/* Reiter „Analyse“ in der Metabox des klassischen Editors. */
+.wp360-st-classic-keyword {
+	padding-bottom: 8px;
+	border-bottom: 1px solid #e0e0e0;
+	margin-bottom: 8px;
+}
+
+.wp360-st-classic-analysis {
+	max-width: 720px;
+}
+
+.wp360-st-classic-analysis .wp360-st-analysis-lights {
+	margin: 12px 0;
+}
+
+.wp360-st-classic-analysis details {
+	margin: 0 0 8px;
+	border-top: 1px solid #e0e0e0;
+	padding-top: 8px;
+}
+
+.wp360-st-classic-analysis summary {
+	font-weight: 600;
+	cursor: pointer;
+	margin-bottom: 8px;
+}
+
+.wp360-st-classic-analysis .notice {
+	margin: 8px 0;
+}
+
+/* Pro: Panel „Schema-Typen“ (P1). */
+.wp360-st-schema-pro {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wp360-st-schema-node {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 10px;
+	border: 1px solid #dcdcde;
+	border-radius: 2px;
+}
+
+.wp360-st-schema-node.is-incomplete {
+	border-color: #d63638;
+}
+
+.wp360-st-schema-node__head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+}
+
+.wp360-st-schema-node__ok {
+	margin: 0;
+	color: #007017;
+}
+
+.wp360-st-schema-node__warning {
+	margin: 0;
+	padding-left: 8px;
+	border-left: 3px solid #dba617;
+	color: #50575e;
+}
+
+.wp360-st-schema-field.is-missing input,
+.wp360-st-schema-field.is-missing textarea,
+.wp360-st-schema-field.is-missing select,
+.wp360-st-schema-custom.is-missing textarea {
+	border-color: #d63638;
+	box-shadow: 0 0 0 1px #d63638;
+}
+
+.wp360-st-schema-field.is-missing label,
+.wp360-st-schema-field.is-missing legend {
+	color: #d63638;
+}
+
+.wp360-st-schema-add {
+	display: flex;
+	gap: 8px;
+	align-items: flex-end;
+}
+
+.wp360-st-schema-add .components-base-control {
+	flex: 1;
+}
+
+.wp360-st-schema-custom textarea {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+/* Pro: Panel „Interne Links“ (P4). */
+.wp360-st-link-suggestions {
+	margin: 12px 0 0;
+}
+
+.wp360-st-link-suggestion {
+	margin: 0 0 12px;
+	padding: 0 0 12px;
+	border-bottom: 1px solid #e0e0e0;
+	overflow-wrap: anywhere;
+}
+
+.wp360-st-link-suggestion .description {
+	margin: 4px 0 6px;
+}

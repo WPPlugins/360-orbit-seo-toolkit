@@ -1,0 +1,670 @@
+/* 360 Orbit SEO Toolkit: Stil der Plugin-Seite. Plugin-Farbe Fuchsia #A21CAF. */
+.wp360-st-wrap .wp360-st-box {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	max-width: 1200px;
+}
+
+.wp360-st-wrap .wp360-st-box h2 {
+	font-size: 1.15em;
+	margin: 1.4em 0 .6em;
+}
+
+.wp360-st-wrap .wp360-st-box > h2:first-child {
+	margin-top: 0;
+}
+
+.wp360-st-pill {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	color: #fff;
+}
+
+.wp360-st-pill-on {
+	background: #a21caf;
+}
+
+.wp360-st-pill-off {
+	background: #646970;
+}
+
+/* Module: Schalter je Modul als Liste. */
+.wp360-st-wrap .wp360-st-modules {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wp360-st-wrap .wp360-st-modules li {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	padding: 12px 0;
+	border-top: 1px solid #f0f0f1;
+	margin: 0;
+}
+
+.wp360-st-wrap .wp360-st-modules li:first-child {
+	border-top: 0;
+}
+
+.wp360-st-wrap .wp360-st-modules input[type="checkbox"] {
+	margin-top: 3px;
+}
+
+.wp360-st-wrap .wp360-st-modules .description {
+	display: block;
+	margin-top: 2px;
+}
+
+.wp360-st-wrap .wp360-st-modules li {
+	flex-wrap: wrap;
+}
+
+/* Text neben Pille bzw. Schalter nimmt den Rest der Zeile; nur „Trotz … ausgeben“ bricht um. */
+.wp360-st-wrap .wp360-st-modules li > label,
+.wp360-st-wrap .wp360-st-modules li > span:not(.wp360-st-pill):not(.wp360-st-override) {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.wp360-st-wrap .wp360-st-self-test code {
+	white-space: nowrap;
+}
+
+/* Gleich breite Pillen (An, Aus, Stumm), damit die Texte buendig stehen. */
+.wp360-st-wrap .wp360-st-modules .wp360-st-pill {
+	min-width: 52px;
+	text-align: center;
+	flex-shrink: 0;
+}
+
+/* „Trotz … ausgeben“ unter dem Modul, eingerueckt wie sein Text. */
+.wp360-st-wrap .wp360-st-override {
+	flex-basis: 100%;
+	padding: 8px 0 0 28px;
+}
+
+.wp360-st-wrap .wp360-st-override .description {
+	color: #8a6116;
+}
+
+/* Rueckmeldung nach dem Speichern neben dem Knopf. */
+.wp360-st-wrap .wp360-st-status {
+	display: inline-block;
+	margin-left: 10px;
+	vertical-align: middle;
+}
+
+.wp360-st-wrap .wp360-st-status.is-error {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.wp360-st-wrap .wp360-st-logo-preview img {
+	display: block;
+	max-width: 160px;
+	max-height: 80px;
+	margin-bottom: 8px;
+}
+
+.wp360-st-wrap .wp360-st-separators label {
+	display: inline-block;
+	margin: 0 14px 6px 0;
+	white-space: nowrap;
+}
+
+.wp360-st-wrap .wp360-st-separators code {
+	font-size: 15px;
+}
+
+/* `hidden` gilt auch fuer Knoepfe (WordPress setzt .button auf inline-block). */
+.wp360-st-wrap [hidden] {
+	display: none !important;
+}
+
+/* Assistent: Schrittanzeige, Auswahl, Navigation. */
+.wp360-st-wrap .wp360-st-steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 18px;
+	list-style: none;
+	margin: 0 0 20px;
+	padding: 0 0 14px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.wp360-st-wrap .wp360-st-steps li {
+	margin: 0;
+	color: #646970;
+}
+
+.wp360-st-wrap .wp360-st-step-number {
+	display: inline-block;
+	width: 22px;
+	height: 22px;
+	line-height: 22px;
+	border-radius: 50%;
+	background: #dcdcde;
+	color: #1d2327;
+	text-align: center;
+	font-size: 12px;
+	font-weight: 600;
+	margin-right: 4px;
+}
+
+.wp360-st-wrap .wp360-st-steps li.is-current {
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.wp360-st-wrap .wp360-st-steps li.is-current .wp360-st-step-number,
+.wp360-st-wrap .wp360-st-steps li.is-done .wp360-st-step-number {
+	background: #a21caf;
+	color: #fff;
+}
+
+.wp360-st-wrap .wp360-st-wizard fieldset {
+	border: 0;
+	margin: 0;
+	padding: 0;
+	min-width: 0;
+}
+
+.wp360-st-wrap .wp360-st-wizard legend {
+	padding: 0;
+}
+
+.wp360-st-wrap .wp360-st-wizard legend h2 {
+	margin: 0 0 .4em;
+}
+
+.wp360-st-wrap .wp360-st-wizard h2:focus {
+	outline: none;
+}
+
+.wp360-st-wrap .wp360-st-wizard h3 {
+	font-size: 1em;
+	margin: 1.4em 0 .5em;
+}
+
+.wp360-st-wrap .wp360-st-choices label {
+	display: inline-block;
+	margin: 0 18px 8px 0;
+}
+
+.wp360-st-wrap .wp360-st-hint {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	padding: 8px 12px;
+	max-width: 760px;
+}
+
+.wp360-st-wrap .wp360-st-wizard-nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 12px;
+	margin-top: 24px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.wp360-st-wrap .wp360-st-wizard-nav .wp360-st-cancel {
+	margin-left: auto;
+}
+
+.wp360-st-wrap .wp360-st-wizard-nav .wp360-st-status {
+	flex-basis: 100%;
+	margin: 0;
+}
+
+/* Handy: Tabellen scrollen in sich, Formularfelder volle Breite. */
+@media screen and (max-width: 782px) {
+	.wp360-st-wrap table.widefat {
+		display: block;
+		overflow-x: auto;
+	}
+
+	.wp360-st-wrap .wp360-st-box {
+		padding: 12px 14px;
+	}
+
+	.wp360-st-wrap .wp360-st-status {
+		display: block;
+		margin: 8px 0 0;
+	}
+}
+
+
+/* wp360-ui:start Gemeinsamer Stil aller 360-Orbit-Plugins (Buttons, Karten, Lizenz, Export/Import). Steht in jedem Plugin gleich; nur die Farben unterscheiden sich. */
+.wp360-st-wrap {
+	--wp360-accent: #A21CAF;
+	--wp360-accent-dark: #86198F;
+	--wp360-accent-soft: #FAE8FF;
+}
+
+/* Hauptaktion: gefuellt in der Plugin-Farbe. */
+.wp360-st-wrap .button-primary,
+.wp360-st-wrap .button.button-primary {
+	background: var(--wp360-accent);
+	border-color: var(--wp360-accent-dark);
+	color: #fff;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+.wp360-st-wrap .button-primary:hover,
+.wp360-st-wrap .button-primary:focus,
+.wp360-st-wrap .button.button-primary:hover,
+.wp360-st-wrap .button.button-primary:focus {
+	background: var(--wp360-accent-dark);
+	border-color: var(--wp360-accent-dark);
+	color: #fff;
+}
+
+/* Nebenaktion: Umriss in der Plugin-Farbe. */
+.wp360-st-wrap .button:not(.button-primary):not(.button-link):not(.button-link-delete):not(.wp360-license-disconnect):not([disabled]):not(.disabled) {
+	background: #fff;
+	border-color: var(--wp360-accent);
+	color: var(--wp360-accent-dark);
+}
+
+.wp360-st-wrap .button:not(.button-primary):not(.button-link):not(.button-link-delete):not(.wp360-license-disconnect):not([disabled]):not(.disabled):hover,
+.wp360-st-wrap .button:not(.button-primary):not(.button-link):not(.button-link-delete):not(.wp360-license-disconnect):not([disabled]):not(.disabled):focus {
+	background: var(--wp360-accent-soft);
+	border-color: var(--wp360-accent-dark);
+	color: var(--wp360-accent-dark);
+}
+
+/* Untermenue innerhalb eines Reiters (Gruppen von Einstellungen). */
+.wp360-st-wrap .wp360-subnav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 14px 0 12px;
+}
+
+.wp360-st-wrap .wp360-subnav-item {
+	padding: 6px 14px;
+	border: 1px solid #dcdcde;
+	border-radius: 999px;
+	background: #fff;
+	color: #3c434a;
+	text-decoration: none;
+	line-height: 1.4;
+}
+
+.wp360-st-wrap .wp360-subnav-item:hover,
+.wp360-st-wrap .wp360-subnav-item:focus {
+	border-color: var(--wp360-accent);
+	color: var(--wp360-accent-dark);
+}
+
+.wp360-st-wrap .wp360-subnav-item.is-active {
+	border-color: var(--wp360-accent-dark);
+	background: var(--wp360-accent);
+	color: #fff;
+	font-weight: 600;
+}
+
+/* wp360-ui:end */
+
+/* Reiter „Titel & Meta“: Variablen-Auswahl, Abschnitte je Inhaltstyp. */
+.wp360-st-wrap .wp360-st-variables {
+	position: sticky;
+	top: 32px;
+	z-index: 5;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 12px;
+	margin: 12px 0;
+}
+
+.wp360-st-wrap .wp360-st-variables .button-small {
+	margin: 2px 4px 2px 0;
+	font-family: Consolas, Monaco, monospace;
+}
+
+.wp360-st-wrap .wp360-st-variables .description {
+	margin: 4px 0 0;
+}
+
+.wp360-st-wrap .wp360-st-meta h3 {
+	margin: 1.6em 0 0;
+	font-size: 1em;
+}
+
+.wp360-st-wrap .wp360-st-meta h3 code {
+	font-weight: 400;
+	font-size: 12px;
+}
+
+@media screen and (max-width: 782px) {
+	.wp360-st-wrap .wp360-st-variables {
+		position: static;
+	}
+}
+
+.wp360-st-wrap .wp360-st-pre {
+	max-height: 320px;
+	overflow: auto;
+	margin: 0 0 8px;
+	padding: 12px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	font-size: 12px;
+}
+
+.wp360-st-wrap .wp360-st-parts {
+	max-width: 640px;
+	margin: 8px 0 16px;
+}
+
+.wp360-st-wrap .wp360-st-table-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	margin: 8px 0 12px;
+}
+
+.wp360-st-wrap .wp360-st-table-scroll table {
+	min-width: 560px;
+}
+
+.wp360-st-wrap .wp360-st-import fieldset {
+	/* Ein fieldset ist sonst mindestens so breit wie die Tabelle darin (min-content). */
+	min-width: 0;
+	margin: 0 0 8px;
+}
+
+.wp360-st-wrap .wp360-st-import-progress {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 12px 0;
+}
+
+.wp360-st-wrap .wp360-st-import-progress[hidden] {
+	display: none;
+}
+
+.wp360-st-wrap .wp360-st-import-progress progress {
+	width: min(320px, 100%);
+}
+
+.wp360-st-wrap .wp360-st-import-progress .is-error {
+	color: #b32d2e;
+}
+
+.wp360-st-wrap .wp360-st-import-actions .button {
+	margin: 0 8px 8px 0;
+}
+
+/* Reiter „Analyse“: Inhaltstypen mit Schalter und Mindestlaenge in einer Zeile. */
+.wp360-st-wrap .wp360-st-analysis-types th,
+.wp360-st-wrap .wp360-st-analysis-types td {
+	vertical-align: middle;
+}
+
+/* Pro: Reiter „Schema-Vorlagen“ (P1). */
+.wp360-st-wrap .wp360-st-template {
+	margin: 0 0 16px;
+	padding: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 2px;
+	background: #fff;
+	min-width: 0;
+}
+
+.wp360-st-wrap .wp360-st-template__conditions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 16px;
+	align-items: flex-end;
+	margin-bottom: 12px;
+}
+
+.wp360-st-wrap .wp360-st-template__conditions label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-weight: 600;
+}
+
+.wp360-st-wrap .wp360-st-template__term {
+	display: flex;
+	gap: 6px;
+	font-weight: 400;
+}
+
+.wp360-st-wrap .wp360-st-template__term input {
+	width: 12em;
+}
+
+.wp360-st-wrap .wp360-st-template__map {
+	overflow-x: auto;
+}
+
+/* Pro: Weiterleitungen (P2). */
+.wp360-st-pill-error {
+	background: #b32d2e;
+}
+
+.wp360-st-pill-info {
+	background: #2271b1;
+}
+
+.wp360-st-wrap .wp360-st-inline-form {
+	display: inline;
+}
+
+.wp360-st-wrap .wp360-st-inline-form .button-link {
+	vertical-align: baseline;
+}
+
+.wp360-st-wrap .wp360-st-chains {
+	list-style: disc;
+	margin-left: 20px;
+	overflow-wrap: anywhere;
+}
+
+/* Pro: Site-Audit (P5). Neutrale Ampelfarben, nicht die Markenfarbe. */
+.wp360-st-wrap .wp360-st-severity {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.wp360-st-wrap .wp360-st-severity--error {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.wp360-st-wrap .wp360-st-severity--warning {
+	background: #fcf9e8;
+	color: #6e4e00;
+}
+
+.wp360-st-wrap .wp360-st-severity--notice {
+	background: #f0f0f1;
+	color: #3c434a;
+}
+
+.wp360-st-wrap .wp360-st-audit-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.wp360-st-wrap .wp360-st-audit-detail {
+	overflow-wrap: anywhere;
+}
+
+.wp360-st-wrap .wp360-st-audit-filter select {
+	max-width: 100%;
+	min-width: 0;
+}
+
+/* Massenbearbeitung (Pro) */
+.wp360-st-bulk-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.wp360-st-bulk-table .wp-list-table td {
+	vertical-align: top;
+}
+
+.wp360-st-bulk-table .column-name {
+	width: 18%;
+}
+
+.wp360-st-bulk-table .column-seo_title {
+	width: 24%;
+}
+
+.wp360-st-bulk-table .column-keyword {
+	width: 14%;
+}
+
+.wp360-st-bulk-table .column-noindex,
+.wp360-st-bulk-table .column-light {
+	width: 72px;
+}
+
+.wp360-st-bulk-table tr.is-changed td {
+	background: #fbf3fc;
+}
+
+.wp360-st-bulk-table .is-changed:is(input, textarea) {
+	border-color: #a21caf;
+	box-shadow: 0 0 0 1px #a21caf;
+}
+
+.wp360-st-bulk-count {
+	display: block;
+	margin-top: 2px;
+	font-size: 11px;
+	color: #646970;
+}
+
+.wp360-st-bulk-count.is-long {
+	color: #b32d2e;
+}
+
+.wp360-st-bulk-table .wp360-st-light {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.wp360-st-bulk-table .wp360-st-light__dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #c3c4c7;
+}
+
+.wp360-st-bulk-table .wp360-st-light--green .wp360-st-light__dot {
+	background: #00a32a;
+}
+
+.wp360-st-bulk-table .wp360-st-light--yellow .wp360-st-light__dot {
+	background: #dba617;
+}
+
+.wp360-st-bulk-table .wp360-st-light--red .wp360-st-light__dot {
+	background: #d63638;
+}
+
+.wp360-st-bulk-actions {
+	position: sticky;
+	bottom: 0;
+	margin: 0;
+	padding: 12px 0;
+	background: #f0f0f1;
+}
+
+.wp360-st-status.is-error {
+	color: #b32d2e;
+}
+
+.wp360-st-bulk-ai-options {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 20px;
+}
+
+/* Local SEO (Pro) */
+.wp360-st-local-address {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+}
+
+.wp360-st-local-hours th {
+	width: 120px;
+}
+
+.wp360-st-local-slots {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 16px;
+}
+
+.wp360-st-local-slot {
+	white-space: nowrap;
+}
+
+.wp360-st-local-department {
+	margin: 12px 0;
+	padding: 8px 12px;
+	border: 1px solid #dcdcde;
+}
+
+.wp360-st-code {
+	max-height: 420px;
+	overflow: auto;
+	padding: 12px;
+	background: #f6f7f7;
+	white-space: pre;
+}
+
+
+.wp360-st-table-wrap {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+@media screen and (max-width: 600px) {
+	.wp360-st-local-hours tr,
+	.wp360-st-local-hours th,
+	.wp360-st-local-hours td {
+		display: block;
+		width: auto;
+	}
+
+	.wp360-st-local-slot {
+		white-space: normal;
+	}
+}
